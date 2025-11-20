@@ -305,10 +305,41 @@ body {
     color: var(--text-primary);
 }
 
-.guide-text {
+.guide-body {
     color: var(--text-secondary);
     line-height: 1.8;
+}
+
+.guide-body h3 {
+    color: var(--text-primary);
+    font-size: 1.3rem;
+    margin-top: 20px;
     margin-bottom: 15px;
+}
+
+.guide-body p {
+    margin-bottom: 15px;
+}
+
+.guide-body ol,
+.guide-body ul {
+    margin-left: 25px;
+    margin-bottom: 20px;
+}
+
+.guide-body li {
+    margin-bottom: 10px;
+    color: var(--text-secondary);
+}
+
+.guide-body a {
+    color: var(--primary-color);
+    text-decoration: none;
+    font-weight: 600;
+}
+
+.guide-body a:hover {
+    text-decoration: underline;
 }
 
 /* Tool Actions Container */

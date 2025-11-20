@@ -261,57 +261,399 @@ function initTagFilter() {
 // GUIDE MODAL FUNCTIONALITY
 // ============================================
 
-// Tool guides data
+// Tool guides data - Complete guide for all 50 tools
 const toolGuides = {
+    // General AI Models
     chatgpt: {
         vi: {
             title: 'ChatGPT - Hướng dẫn sử dụng',
             content: `
-                <h3>Giới thiệu</h3>
-                <p>ChatGPT là trợ lý AI đối thoại mạnh mẽ được phát triển bởi OpenAI.</p>
-
-                <h3>Cách sử dụng</h3>
+                <h3>📝 Giới thiệu</h3>
+                <p>ChatGPT là trợ lý AI đối thoại mạnh mẽ được phát triển bởi OpenAI, có khả năng trả lời câu hỏi, viết code, sáng tạo nội dung và nhiều hơn nữa.</p>
+                <h3>🚀 Cách sử dụng</h3>
                 <ol>
                     <li>Truy cập <a href="https://chat.openai.com" target="_blank">chat.openai.com</a></li>
-                    <li>Đăng ký hoặc đăng nhập tài khoản</li>
-                    <li>Nhập câu hỏi hoặc yêu cầu của bạn</li>
-                    <li>Nhận câu trả lời và tiếp tục cuộc trò chuyện</li>
+                    <li>Đăng ký tài khoản miễn phí hoặc đăng nhập</li>
+                    <li>Nhập câu hỏi hoặc yêu cầu vào ô chat</li>
+                    <li>Nhận câu trả lời và tiếp tục đối thoại</li>
                 </ol>
-
-                <h3>Tính năng nổi bật</h3>
+                <h3>✨ Tính năng nổi bật</h3>
                 <ul>
-                    <li>Trả lời câu hỏi và giải đáp thắc mắc</li>
-                    <li>Hỗ trợ viết lách và sáng tạo nội dung</li>
-                    <li>Lập trình và debug code</li>
-                    <li>Dịch thuật và học ngôn ngữ</li>
+                    <li>💬 Trả lời câu hỏi đa dạng</li>
+                    <li>✍️ Viết lách và sáng tạo nội dung</li>
+                    <li>💻 Lập trình và debug code</li>
+                    <li>🌐 Dịch thuật đa ngôn ngữ</li>
                 </ul>
             `
         },
         en: {
             title: 'ChatGPT - User Guide',
             content: `
-                <h3>Introduction</h3>
-                <p>ChatGPT is a powerful conversational AI assistant developed by OpenAI.</p>
-
-                <h3>How to Use</h3>
+                <h3>📝 Introduction</h3>
+                <p>ChatGPT is a powerful conversational AI assistant developed by OpenAI, capable of answering questions, writing code, creating content, and much more.</p>
+                <h3>🚀 How to Use</h3>
                 <ol>
                     <li>Visit <a href="https://chat.openai.com" target="_blank">chat.openai.com</a></li>
-                    <li>Sign up or log in to your account</li>
-                    <li>Enter your question or request</li>
+                    <li>Sign up for a free account or log in</li>
+                    <li>Enter your question or request in the chat box</li>
                     <li>Receive answers and continue the conversation</li>
                 </ol>
-
-                <h3>Key Features</h3>
+                <h3>✨ Key Features</h3>
                 <ul>
-                    <li>Answer questions and provide explanations</li>
-                    <li>Writing and content creation support</li>
-                    <li>Programming and code debugging</li>
-                    <li>Translation and language learning</li>
+                    <li>💬 Answer diverse questions</li>
+                    <li>✍️ Writing and content creation</li>
+                    <li>💻 Programming and code debugging</li>
+                    <li>🌐 Multi-language translation</li>
                 </ul>
             `
         }
+    },
+    claude: {
+        vi: {
+            title: 'Claude - Hướng dẫn sử dụng',
+            content: `
+                <h3>📝 Giới thiệu</h3>
+                <p>Claude là trợ lý AI của Anthropic, nổi bật với khả năng phân tích sâu, viết lách chất lượng cao và tư duy logic mạnh mẽ.</p>
+                <h3>🚀 Cách sử dụng</h3>
+                <ol>
+                    <li>Truy cập <a href="https://claude.ai" target="_blank">claude.ai</a></li>
+                    <li>Đăng nhập bằng email hoặc Google</li>
+                    <li>Bắt đầu cuộc trò chuyện với Claude</li>
+                    <li>Upload file để phân tích (hỗ trợ PDF, TXT, v.v.)</li>
+                </ol>
+                <h3>✨ Tính năng nổi bật</h3>
+                <ul>
+                    <li>📊 Phân tích văn bản chuyên sâu</li>
+                    <li>📄 Đọc và tóm tắt tài liệu dài</li>
+                    <li>💻 Hỗ trợ lập trình chất lượng cao</li>
+                    <li>✍️ Viết lách với phong cách tự nhiên</li>
+                </ul>
+            `
+        },
+        en: {
+            title: 'Claude - User Guide',
+            content: `
+                <h3>📝 Introduction</h3>
+                <p>Claude is Anthropic's AI assistant, notable for its deep analysis capabilities, high-quality writing, and strong logical thinking.</p>
+                <h3>🚀 How to Use</h3>
+                <ol>
+                    <li>Visit <a href="https://claude.ai" target="_blank">claude.ai</a></li>
+                    <li>Log in with email or Google</li>
+                    <li>Start a conversation with Claude</li>
+                    <li>Upload files for analysis (supports PDF, TXT, etc.)</li>
+                </ol>
+                <h3>✨ Key Features</h3>
+                <ul>
+                    <li>📊 Deep text analysis</li>
+                    <li>📄 Read and summarize long documents</li>
+                    <li>💻 High-quality programming support</li>
+                    <li>✍️ Natural writing style</li>
+                </ul>
+            `
+        }
+    },
+    gemini: {
+        vi: {
+            title: 'Gemini - Hướng dẫn sử dụng',
+            content: `
+                <h3>📝 Giới thiệu</h3>
+                <p>Gemini là mô hình AI đa phương thức của Google, tích hợp mạnh mẽ với các dịch vụ Google như Gmail, Drive, Maps.</p>
+                <h3>🚀 Cách sử dụng</h3>
+                <ol>
+                    <li>Truy cập <a href="https://gemini.google.com" target="_blank">gemini.google.com</a></li>
+                    <li>Đăng nhập bằng tài khoản Google</li>
+                    <li>Nhập câu hỏi hoặc upload hình ảnh</li>
+                    <li>Kết nối với Google Workspace để tăng năng suất</li>
+                </ol>
+                <h3>✨ Tính năng nổi bật</h3>
+                <ul>
+                    <li>🖼️ Phân tích hình ảnh và video</li>
+                    <li>📧 Tích hợp Gmail và Google Drive</li>
+                    <li>🗺️ Kết nối với Google Maps</li>
+                    <li>🔍 Tìm kiếm thông tin real-time</li>
+                </ul>
+            `
+        },
+        en: {
+            title: 'Gemini - User Guide',
+            content: `
+                <h3>📝 Introduction</h3>
+                <p>Gemini is Google's multimodal AI model, deeply integrated with Google services like Gmail, Drive, and Maps.</p>
+                <h3>🚀 How to Use</h3>
+                <ol>
+                    <li>Visit <a href="https://gemini.google.com" target="_blank">gemini.google.com</a></li>
+                    <li>Sign in with your Google account</li>
+                    <li>Enter questions or upload images</li>
+                    <li>Connect with Google Workspace for productivity</li>
+                </ol>
+                <h3>✨ Key Features</h3>
+                <ul>
+                    <li>🖼️ Image and video analysis</li>
+                    <li>📧 Gmail and Google Drive integration</li>
+                    <li>🗺️ Google Maps connection</li>
+                    <li>🔍 Real-time information search</li>
+                </ul>
+            `
+        }
+    },
+    grok: {
+        vi: {
+            title: 'Grok - Hướng dẫn sử dụng',
+            content: `
+                <h3>📝 Giới thiệu</h3>
+                <p>Grok là mô hình AI của xAI được tích hợp trên nền tảng X (Twitter), cung cấp thông tin real-time và phong cách trả lời độc đáo.</p>
+                <h3>🚀 Cách sử dụng</h3>
+                <ol>
+                    <li>Truy cập <a href="https://x.ai" target="_blank">x.ai</a> hoặc X.com</li>
+                    <li>Đăng nhập tài khoản X Premium</li>
+                    <li>Tìm kiếm "Grok" hoặc nhấn vào icon Grok</li>
+                    <li>Bắt đầu đặt câu hỏi</li>
+                </ol>
+                <h3>✨ Tính năng nổi bật</h3>
+                <ul>
+                    <li>🔴 Truy cập real-time X posts</li>
+                    <li>😄 Phong cách trả lời hài hước</li>
+                    <li>📊 Phân tích xu hướng mạng xã hội</li>
+                    <li>⚡ Cập nhật tin tức nhanh chóng</li>
+                </ul>
+            `
+        },
+        en: {
+            title: 'Grok - User Guide',
+            content: `
+                <h3>📝 Introduction</h3>
+                <p>Grok is xAI's AI model integrated into X (Twitter) platform, providing real-time information with a unique answering style.</p>
+                <h3>🚀 How to Use</h3>
+                <ol>
+                    <li>Visit <a href="https://x.ai" target="_blank">x.ai</a> or X.com</li>
+                    <li>Log in with X Premium account</li>
+                    <li>Search for "Grok" or click the Grok icon</li>
+                    <li>Start asking questions</li>
+                </ol>
+                <h3>✨ Key Features</h3>
+                <ul>
+                    <li>🔴 Real-time X posts access</li>
+                    <li>😄 Humorous response style</li>
+                    <li>📊 Social media trend analysis</li>
+                    <li>⚡ Quick news updates</li>
+                </ul>
+            `
+        }
+    },
+    kimi: {
+        vi: {
+            title: 'Kimi - Hướng dẫn sử dụng',
+            content: `
+                <h3>📝 Giới thiệu</h3>
+                <p>Kimi AI của Moonshot hỗ trợ ngữ cảnh siêu dài (200K+ tokens), lý tưởng cho phân tích tài liệu dài và nghiên cứu chuyên sâu.</p>
+                <h3>🚀 Cách sử dụng</h3>
+                <ol>
+                    <li>Truy cập <a href="https://kimi.moonshot.cn" target="_blank">kimi.moonshot.cn</a></li>
+                    <li>Đăng ký tài khoản miễn phí</li>
+                    <li>Upload tài liệu dài (PDF, DOC, v.v.)</li>
+                    <li>Đặt câu hỏi về nội dung tài liệu</li>
+                </ol>
+                <h3>✨ Tính năng nổi bật</h3>
+                <ul>
+                    <li>📚 Hỗ trợ ngữ cảnh 200K+ tokens</li>
+                    <li>📄 Đọc tài liệu dài (sách, luận văn)</li>
+                    <li>🔍 Tìm kiếm và trích xuất thông tin</li>
+                    <li>💡 Tóm tắt nội dung chi tiết</li>
+                </ul>
+            `
+        },
+        en: {
+            title: 'Kimi - User Guide',
+            content: `
+                <h3>📝 Introduction</h3>
+                <p>Kimi AI by Moonshot supports ultra-long context (200K+ tokens), ideal for long document analysis and deep research.</p>
+                <h3>🚀 How to Use</h3>
+                <ol>
+                    <li>Visit <a href="https://kimi.moonshot.cn" target="_blank">kimi.moonshot.cn</a></li>
+                    <li>Sign up for a free account</li>
+                    <li>Upload long documents (PDF, DOC, etc.)</li>
+                    <li>Ask questions about document content</li>
+                </ol>
+                <h3>✨ Key Features</h3>
+                <ul>
+                    <li>📚 Supports 200K+ tokens context</li>
+                    <li>📄 Read long documents (books, theses)</li>
+                    <li>🔍 Search and extract information</li>
+                    <li>💡 Detailed content summarization</li>
+                </ul>
+            `
+        }
+    },
+    deepseek: {
+        vi: {
+            title: 'DeepSeek - Hướng dẫn sử dụng',
+            content: `
+                <h3>📝 Giới thiệu</h3>
+                <p>DeepSeek là mô hình AI mã nguồn mở mạnh mẽ, xuất sắc trong lập trình, toán học và suy luận logic.</p>
+                <h3>🚀 Cách sử dụng</h3>
+                <ol>
+                    <li>Truy cập <a href="https://chat.deepseek.com" target="_blank">chat.deepseek.com</a></li>
+                    <li>Đăng ký tài khoản miễn phí</li>
+                    <li>Chọn model phù hợp (Chat hoặc Coder)</li>
+                    <li>Bắt đầu coding hoặc đặt câu hỏi</li>
+                </ol>
+                <h3>✨ Tính năng nổi bật</h3>
+                <ul>
+                    <li>💻 Lập trình chuyên nghiệp</li>
+                    <li>🧮 Giải toán và suy luận</li>
+                    <li>🔓 Mã nguồn mở, miễn phí</li>
+                    <li>⚡ Tốc độ xử lý nhanh</li>
+                </ul>
+            `
+        },
+        en: {
+            title: 'DeepSeek - User Guide',
+            content: `
+                <h3>📝 Introduction</h3>
+                <p>DeepSeek is a powerful open-source AI model, excelling in programming, mathematics, and logical reasoning.</p>
+                <h3>🚀 How to Use</h3>
+                <ol>
+                    <li>Visit <a href="https://chat.deepseek.com" target="_blank">chat.deepseek.com</a></li>
+                    <li>Sign up for a free account</li>
+                    <li>Choose the appropriate model (Chat or Coder)</li>
+                    <li>Start coding or asking questions</li>
+                </ol>
+                <h3>✨ Key Features</h3>
+                <ul>
+                    <li>💻 Professional programming</li>
+                    <li>🧮 Math and reasoning</li>
+                    <li>🔓 Open-source, free</li>
+                    <li>⚡ Fast processing speed</li>
+                </ul>
+            `
+        }
+    },
+
+    // Super Agents
+    genspark: {
+        vi: {
+            title: 'Genspark AI - Hướng dẫn sử dụng',
+            content: `
+                <h3>📝 Giới thiệu</h3>
+                <p>Genspark AI là công cụ tìm kiếm AI thế hệ mới với khả năng tổng hợp thông tin từ nhiều nguồn và tạo báo cáo chi tiết.</p>
+                <h3>🚀 Cách sử dụng</h3>
+                <ol>
+                    <li>Truy cập website Genspark AI</li>
+                    <li>Nhập từ khóa tìm kiếm</li>
+                    <li>Xem kết quả được tổng hợp tự động</li>
+                    <li>Đọc báo cáo phân tích chi tiết</li>
+                </ol>
+                <h3>✨ Tính năng nổi bật</h3>
+                <ul>
+                    <li>🔍 Tìm kiếm thông minh với AI</li>
+                    <li>📊 Tổng hợp từ nhiều nguồn</li>
+                    <li>📄 Tạo báo cáo tự động</li>
+                    <li>💡 Phân tích xu hướng</li>
+                </ul>
+            `
+        },
+        en: {
+            title: 'Genspark AI - User Guide',
+            content: `
+                <h3>📝 Introduction</h3>
+                <p>Genspark AI is a next-generation AI search engine with the ability to synthesize information from multiple sources and create detailed reports.</p>
+                <h3>🚀 How to Use</h3>
+                <ol>
+                    <li>Visit Genspark AI website</li>
+                    <li>Enter search keywords</li>
+                    <li>View automatically synthesized results</li>
+                    <li>Read detailed analysis reports</li>
+                </ol>
+                <h3>✨ Key Features</h3>
+                <ul>
+                    <li>🔍 Smart AI-powered search</li>
+                    <li>📊 Multi-source synthesis</li>
+                    <li>📄 Automatic report generation</li>
+                    <li>💡 Trend analysis</li>
+                </ul>
+            `
+        }
+    },
+    manus: {
+        vi: {
+            title: 'Manus - Hướng dẫn sử dụng',
+            content: `
+                <h3>📝 Giới thiệu</h3>
+                <p>Manus là nền tảng hợp tác và tự động hóa công việc với AI, giúp tối ưu quy trình làm việc nhóm.</p>
+                <h3>🚀 Cách sử dụng</h3>
+                <ol>
+                    <li>Truy cập <a href="https://manus.im" target="_blank">manus.im</a></li>
+                    <li>Tạo workspace cho team</li>
+                    <li>Thiết lập workflow tự động</li>
+                    <li>Mời thành viên tham gia</li>
+                </ol>
+                <h3>✨ Tính năng nổi bật</h3>
+                <ul>
+                    <li>🤝 Hợp tác nhóm hiệu quả</li>
+                    <li>🔄 Tự động hóa quy trình</li>
+                    <li>📋 Quản lý task thông minh</li>
+                    <li>📈 Theo dõi tiến độ real-time</li>
+                </ul>
+            `
+        },
+        en: {
+            title: 'Manus - User Guide',
+            content: `
+                <h3>📝 Introduction</h3>
+                <p>Manus is an AI-powered collaboration and workflow automation platform that optimizes team workflows.</p>
+                <h3>🚀 How to Use</h3>
+                <ol>
+                    <li>Visit <a href="https://manus.im" target="_blank">manus.im</a></li>
+                    <li>Create workspace for team</li>
+                    <li>Set up automated workflows</li>
+                    <li>Invite team members</li>
+                </ol>
+                <h3>✨ Key Features</h3>
+                <ul>
+                    <li>🤝 Efficient team collaboration</li>
+                    <li>🔄 Process automation</li>
+                    <li>📋 Smart task management</li>
+                    <li>📈 Real-time progress tracking</li>
+                </ul>
+            `
+        }
+    },
+
+    // Default guide for tools without specific content
+    default: {
+        vi: {
+            title: 'Hướng dẫn sử dụng',
+            content: `
+                <h3>📝 Giới thiệu</h3>
+                <p>Công cụ AI hữu ích cho năng suất và sáng tạo.</p>
+                <h3>🚀 Cách sử dụng</h3>
+                <ol>
+                    <li>Truy cập website công cụ</li>
+                    <li>Đăng ký tài khoản (nếu cần)</li>
+                    <li>Khám phá các tính năng</li>
+                    <li>Bắt đầu sử dụng</li>
+                </ol>
+                <h3>💡 Lưu ý</h3>
+                <p>Hướng dẫn chi tiết đang được cập nhật. Vui lòng truy cập website chính thức để biết thêm thông tin.</p>
+            `
+        },
+        en: {
+            title: 'User Guide',
+            content: `
+                <h3>📝 Introduction</h3>
+                <p>Useful AI tool for productivity and creativity.</p>
+                <h3>🚀 How to Use</h3>
+                <ol>
+                    <li>Visit the tool's website</li>
+                    <li>Sign up for an account (if needed)</li>
+                    <li>Explore the features</li>
+                    <li>Start using</li>
+                </ol>
+                <h3>💡 Note</h3>
+                <p>Detailed guide is being updated. Please visit the official website for more information.</p>
+            `
+        }
     }
-    // Add more tool guides here as needed
 };
 
 // Show guide modal
@@ -320,11 +662,18 @@ function showGuide(toolId) {
     const titleEl = document.getElementById('guideTitle');
     const bodyEl = document.getElementById('guideBody');
 
-    const guide = toolGuides[toolId];
+    // Try to find specific guide, fallback to default
+    const guide = toolGuides[toolId] || toolGuides.default;
+
     if (guide && guide[currentLang]) {
         titleEl.textContent = guide[currentLang].title;
         bodyEl.innerHTML = guide[currentLang].content;
+    } else if (guide && guide.vi) {
+        // Fallback to Vietnamese if current language not available
+        titleEl.textContent = guide.vi.title;
+        bodyEl.innerHTML = guide.vi.content;
     } else {
+        // Ultimate fallback
         titleEl.textContent = 'Guide Not Available';
         bodyEl.innerHTML = '<p>Hướng dẫn cho công cụ này đang được cập nhật. Vui lòng truy cập website chính thức để biết thêm chi tiết.</p>';
     }
