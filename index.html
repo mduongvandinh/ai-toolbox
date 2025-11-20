@@ -14,6 +14,11 @@
         <span class="lang-text">EN</span>
     </button>
 
+    <!-- Theme Toggle Button -->
+    <button id="themeToggle" class="theme-toggle" aria-label="Chuyển đổi chế độ sáng/tối">
+        <span class="theme-icon">🌙</span>
+    </button>
+
     <header class="header">
         <div class="container">
             <h1 class="logo">🎯 AI Toolbox</h1>
@@ -54,45 +59,190 @@
 
     <main class="main-content">
         <div class="container">
+            <!-- Tag Filter Bar -->
+            <div class="tag-filter">
+                <button class="filter-tag active" data-tag="all">All Tools</button>
+                <button class="filter-tag" data-tag="ai-model">AI Model</button>
+                <button class="filter-tag" data-tag="chatbot">Chatbot</button>
+                <button class="filter-tag" data-tag="writing">Writing</button>
+                <button class="filter-tag" data-tag="translation">Translation</button>
+                <button class="filter-tag" data-tag="video">Video</button>
+                <button class="filter-tag" data-tag="image">Image</button>
+                <button class="filter-tag" data-tag="design">Design</button>
+                <button class="filter-tag" data-tag="documents">Documents</button>
+                <button class="filter-tag" data-tag="career">Career</button>
+                <button class="filter-tag" data-tag="learning">Learning</button>
+                <button class="filter-tag" data-tag="code">Code</button>
+                <button class="filter-tag" data-tag="automation">Automation</button>
+                <button class="filter-tag" data-tag="social-media">Social Media</button>
+                <button class="filter-tag" data-tag="productivity">Productivity</button>
+            </div>
 
             <!-- General Large Models Section -->
             <section id="general-models" class="tool-section">
                 <h2 class="section-title" data-lang="section-general">🤖 Mô hình AI đa năng</h2>
                 <div class="tools-grid">
-                    <div class="tool-card">
+                    <div class="tool-card" data-tool-id="chatgpt" data-tags="ai-model,chatbot,writing">
+                        <button class="favorite-btn" aria-label="Thêm vào yêu thích">
+                            <span class="heart-icon">♡</span>
+                        </button>
                         <img src="https://chat.openai.com/favicon.ico" alt="ChatGPT" class="tool-logo" onerror="this.style.display='none'; this.nextElementSibling.style.display='block';">
                         <div class="tool-icon" style="display:none;">🧠</div>
                         <h3 class="tool-name">ChatGPT</h3>
+                        <div class="tool-rating" data-tool-id="chatgpt">
+                            <span class="star" data-rating="1">★</span>
+                            <span class="star" data-rating="2">★</span>
+                            <span class="star" data-rating="3">★</span>
+                            <span class="star" data-rating="4">★</span>
+                            <span class="star" data-rating="5">★</span>
+                        </div>
+                        <div class="tool-tags">
+                            <span class="tag">AI Model</span>
+                            <span class="tag">Chatbot</span>
+                            <span class="tag">Writing</span>
+                        </div>
                         <p class="tool-desc" data-lang="desc-chatgpt">Trợ lý AI đối thoại mạnh mẽ của OpenAI</p>
-                        <a href="https://chat.openai.com/" target="_blank" class="tool-link" data-lang="visit">Truy cập</a>
+                        <div class="tool-actions">
+                            <a href="https://chat.openai.com/" target="_blank" class="tool-link" data-lang="visit">Truy cập</a>
+                            <button class="info-btn" data-tool-id="chatgpt" aria-label="Xem hướng dẫn">
+                                <span>ℹ️</span>
+                            </button>
+                        </div>
                     </div>
-                    <div class="tool-card">
+                    <div class="tool-card" data-tool-id="claude" data-tags="ai-model,chatbot,writing">
+                        <button class="favorite-btn" aria-label="Thêm vào yêu thích">
+                            <span class="heart-icon">♡</span>
+                        </button>
                         <img src="https://claude.ai/favicon.ico" alt="Claude" class="tool-logo" onerror="this.style.display='none'; this.nextElementSibling.style.display='block';">
                         <div class="tool-icon" style="display:none;">🎭</div>
                         <h3 class="tool-name">Claude</h3>
+                        <div class="tool-rating" data-tool-id="claude">
+                            <span class="star" data-rating="1">★</span>
+                            <span class="star" data-rating="2">★</span>
+                            <span class="star" data-rating="3">★</span>
+                            <span class="star" data-rating="4">★</span>
+                            <span class="star" data-rating="5">★</span>
+                        </div>
+                        <div class="tool-tags">
+                            <span class="tag">AI Model</span>
+                            <span class="tag">Chatbot</span>
+                            <span class="tag">Writing</span>
+                        </div>
                         <p class="tool-desc" data-lang="desc-claude">Trợ lý thông minh của Anthropic, xuất sắc trong phân tích và viết lách</p>
-                        <a href="https://claude.ai/" target="_blank" class="tool-link" data-lang="visit">Truy cập</a>
+                        <div class="tool-actions">
+                            <a href="https://claude.ai/" target="_blank" class="tool-link" data-lang="visit">Truy cập</a>
+                            <button class="info-btn" data-tool-id="claude" aria-label="Xem hướng dẫn">
+                                <span>ℹ️</span>
+                            </button>
+                        </div>
                     </div>
-                    <div class="tool-card">
+                    <div class="tool-card" data-tool-id="gemini" data-tags="ai-model,chatbot,writing">
+                        <button class="favorite-btn" aria-label="Thêm vào yêu thích">
+                            <span class="heart-icon">♡</span>
+                        </button>
                         <img src="https://www.gstatic.com/lamda/images/gemini_favicon_f069958c85030456e93de685481c559f160ea06b.png" alt="Gemini" class="tool-logo" onerror="this.style.display='none'; this.nextElementSibling.style.display='block';">
                         <div class="tool-icon" style="display:none;">✨</div>
                         <h3 class="tool-name">Gemini</h3>
+                        <div class="tool-rating" data-tool-id="gemini">
+                            <span class="star" data-rating="1">★</span>
+                            <span class="star" data-rating="2">★</span>
+                            <span class="star" data-rating="3">★</span>
+                            <span class="star" data-rating="4">★</span>
+                            <span class="star" data-rating="5">★</span>
+                        </div>
+                        <div class="tool-tags">
+                            <span class="tag">AI Model</span>
+                            <span class="tag">Chatbot</span>
+                            <span class="tag">Writing</span>
+                        </div>
                         <p class="tool-desc" data-lang="desc-gemini">Mô hình AI đa phương thức của Google</p>
-                        <a href="https://gemini.google.com/" target="_blank" class="tool-link" data-lang="visit">Truy cập</a>
+                        <div class="tool-actions">
+                            <a href="https://gemini.google.com/" target="_blank" class="tool-link" data-lang="visit">Truy cập</a>
+                            <button class="info-btn" data-tool-id="gemini" aria-label="Xem hướng dẫn">
+                                <span>ℹ️</span>
+                            </button>
+                        </div>
                     </div>
-                    <div class="tool-card">
+                    <div class="tool-card" data-tool-id="grok" data-tags="ai-model,chatbot,social-media">
+                        <button class="favorite-btn" aria-label="Thêm vào yêu thích">
+                            <span class="heart-icon">♡</span>
+                        </button>
                         <img src="https://www.google.com/s2/favicons?domain=x.ai&sz=128" alt="Grok" class="tool-logo" onerror="this.style.display='none'; this.nextElementSibling.style.display='block';">
                         <div class="tool-icon" style="display:none;">🤖</div>
                         <h3 class="tool-name">Grok</h3>
+                        <div class="tool-rating" data-tool-id="grok">
+                            <span class="star" data-rating="1">★</span>
+                            <span class="star" data-rating="2">★</span>
+                            <span class="star" data-rating="3">★</span>
+                            <span class="star" data-rating="4">★</span>
+                            <span class="star" data-rating="5">★</span>
+                        </div>
+                        <div class="tool-tags">
+                            <span class="tag">AI Model</span>
+                            <span class="tag">Chatbot</span>
+                            <span class="tag">Social Media</span>
+                        </div>
                         <p class="tool-desc" data-lang="desc-grok">Mô hình AI của xAI, được tích hợp trên nền tảng X</p>
-                        <a href="https://x.ai/" target="_blank" class="tool-link" data-lang="visit">Truy cập</a>
+                        <div class="tool-actions">
+                            <a href="https://x.ai/" target="_blank" class="tool-link" data-lang="visit">Truy cập</a>
+                            <button class="info-btn" data-tool-id="grok" aria-label="Xem hướng dẫn">
+                                <span>ℹ️</span>
+                            </button>
+                        </div>
                     </div>
-                    <div class="tool-card">
+                    <div class="tool-card" data-tool-id="kimi" data-tags="ai-model,chatbot,documents">
+                        <button class="favorite-btn" aria-label="Thêm vào yêu thích">
+                            <span class="heart-icon">♡</span>
+                        </button>
                         <img src="https://www.google.com/s2/favicons?domain=kimi.moonshot.cn&sz=128" alt="Kimi" class="tool-logo" onerror="this.style.display='none'; this.nextElementSibling.style.display='block';">
                         <div class="tool-icon" style="display:none;">🌙</div>
                         <h3 class="tool-name">Kimi</h3>
+                        <div class="tool-rating" data-tool-id="kimi">
+                            <span class="star" data-rating="1">★</span>
+                            <span class="star" data-rating="2">★</span>
+                            <span class="star" data-rating="3">★</span>
+                            <span class="star" data-rating="4">★</span>
+                            <span class="star" data-rating="5">★</span>
+                        </div>
+                        <div class="tool-tags">
+                            <span class="tag">AI Model</span>
+                            <span class="tag">Chatbot</span>
+                            <span class="tag">Documents</span>
+                        </div>
                         <p class="tool-desc" data-lang="desc-kimi">Trợ lý AI của Moonshot, hỗ trợ ngữ cảnh siêu dài</p>
-                        <a href="https://kimi.moonshot.cn/" target="_blank" class="tool-link" data-lang="visit">Truy cập</a>
+                        <div class="tool-actions">
+                            <a href="https://kimi.moonshot.cn/" target="_blank" class="tool-link" data-lang="visit">Truy cập</a>
+                            <button class="info-btn" data-tool-id="kimi" aria-label="Xem hướng dẫn">
+                                <span>ℹ️</span>
+                            </button>
+                        </div>
+                    </div>
+                    <div class="tool-card" data-tool-id="deepseek" data-tags="ai-model,code,chatbot">
+                        <button class="favorite-btn" aria-label="Thêm vào yêu thích">
+                            <span class="heart-icon">♡</span>
+                        </button>
+                        <img src="https://www.google.com/s2/favicons?domain=chat.deepseek.com&sz=128" alt="DeepSeek" class="tool-logo" onerror="this.style.display='none'; this.nextElementSibling.style.display='block';">
+                        <div class="tool-icon" style="display:none;">🔮</div>
+                        <h3 class="tool-name">DeepSeek</h3>
+                        <div class="tool-rating" data-tool-id="deepseek">
+                            <span class="star" data-rating="1">★</span>
+                            <span class="star" data-rating="2">★</span>
+                            <span class="star" data-rating="3">★</span>
+                            <span class="star" data-rating="4">★</span>
+                            <span class="star" data-rating="5">★</span>
+                        </div>
+                        <div class="tool-tags">
+                            <span class="tag">AI Model</span>
+                            <span class="tag">Code</span>
+                            <span class="tag">Chatbot</span>
+                        </div>
+                        <p class="tool-desc" data-lang="desc-deepseek">Mô hình AI mã nguồn mở mạnh mẽ, hỗ trợ lập trình và suy luận</p>
+                        <div class="tool-actions">
+                            <a href="https://chat.deepseek.com/" target="_blank" class="tool-link" data-lang="visit">Truy cập</a>
+                            <button class="info-btn" data-tool-id="deepseek" aria-label="Xem hướng dẫn">
+                                <span>ℹ️</span>
+                            </button>
+                        </div>
                     </div>
                 </div>
             </section>
@@ -101,19 +251,59 @@
             <section id="super-agent" class="tool-section">
                 <h2 class="section-title" data-lang="section-super-agent">🚀 Super Agent</h2>
                 <div class="tools-grid">
-                    <div class="tool-card">
+                    <div class="tool-card" data-tool-id="genspark" data-tags="super-agent,search,ai-model">
+                        <button class="favorite-btn" aria-label="Thêm vào yêu thích">
+                            <span class="heart-icon">♡</span>
+                        </button>
                         <img src="https://www.google.com/s2/favicons?domain=genspark.ai&sz=128" alt="Genspark AI" class="tool-logo" onerror="this.style.display='none'; this.nextElementSibling.style.display='block';">
                         <div class="tool-icon" style="display:none;">⚡</div>
                         <h3 class="tool-name">Genspark AI</h3>
+                        <div class="tool-rating" data-tool-id="genspark">
+                            <span class="star" data-rating="1">★</span>
+                            <span class="star" data-rating="2">★</span>
+                            <span class="star" data-rating="3">★</span>
+                            <span class="star" data-rating="4">★</span>
+                            <span class="star" data-rating="5">★</span>
+                        </div>
+                        <div class="tool-tags">
+                            <span class="tag">Super Agent</span>
+                            <span class="tag">Search</span>
+                            <span class="tag">AI Model</span>
+                        </div>
                         <p class="tool-desc" data-lang="desc-genspark">Công cụ tìm kiếm AI thế hệ mới với khả năng tổng hợp thông tin</p>
-                        <a href="https://genspark.ai/" target="_blank" class="tool-link" data-lang="visit">Truy cập</a>
+                        <div class="tool-actions">
+                            <a href="https://genspark.ai/" target="_blank" class="tool-link" data-lang="visit">Truy cập</a>
+                            <button class="info-btn" data-tool-id="genspark" aria-label="Xem hướng dẫn">
+                                <span>ℹ️</span>
+                            </button>
+                        </div>
                     </div>
-                    <div class="tool-card">
+                    <div class="tool-card" data-tool-id="manus" data-tags="super-agent,automation,productivity">
+                        <button class="favorite-btn" aria-label="Thêm vào yêu thích">
+                            <span class="heart-icon">♡</span>
+                        </button>
                         <img src="https://www.google.com/s2/favicons?domain=manus.im&sz=128" alt="Manus" class="tool-logo" onerror="this.style.display='none'; this.nextElementSibling.style.display='block';">
                         <div class="tool-icon" style="display:none;">🤝</div>
                         <h3 class="tool-name">Manus</h3>
+                        <div class="tool-rating" data-tool-id="manus">
+                            <span class="star" data-rating="1">★</span>
+                            <span class="star" data-rating="2">★</span>
+                            <span class="star" data-rating="3">★</span>
+                            <span class="star" data-rating="4">★</span>
+                            <span class="star" data-rating="5">★</span>
+                        </div>
+                        <div class="tool-tags">
+                            <span class="tag">Super Agent</span>
+                            <span class="tag">Automation</span>
+                            <span class="tag">Productivity</span>
+                        </div>
                         <p class="tool-desc" data-lang="desc-manus">Nền tảng hợp tác và tự động hóa công việc với AI</p>
-                        <a href="https://manus.im/" target="_blank" class="tool-link" data-lang="visit">Truy cập</a>
+                        <div class="tool-actions">
+                            <a href="https://manus.im/" target="_blank" class="tool-link" data-lang="visit">Truy cập</a>
+                            <button class="info-btn" data-tool-id="manus" aria-label="Xem hướng dẫn">
+                                <span>ℹ️</span>
+                            </button>
+                        </div>
                     </div>
                 </div>
             </section>
@@ -122,33 +312,113 @@
             <section id="writing" class="tool-section">
                 <h2 class="section-title" data-lang="section-writing">✍️ Viết lách & Nội dung</h2>
                 <div class="tools-grid">
-                    <div class="tool-card">
+                    <div class="tool-card" data-tool-id="jasper" data-tags="writing,ai-model,productivity">
+                        <button class="favorite-btn" aria-label="Thêm vào yêu thích">
+                            <span class="heart-icon">♡</span>
+                        </button>
                         <img src="https://www.google.com/s2/favicons?domain=www.jasper.ai&sz=128" alt="Logo" class="tool-logo" onerror="this.style.display='none'; this.nextElementSibling.style.display='block';">
                         <div class="tool-icon" style="display:none;">📝</div>
                         <h3 class="tool-name">Jasper AI</h3>
+                        <div class="tool-rating" data-tool-id="jasper">
+                            <span class="star" data-rating="1">★</span>
+                            <span class="star" data-rating="2">★</span>
+                            <span class="star" data-rating="3">★</span>
+                            <span class="star" data-rating="4">★</span>
+                            <span class="star" data-rating="5">★</span>
+                        </div>
+                        <div class="tool-tags">
+                            <span class="tag">Writing</span>
+                            <span class="tag">AI Model</span>
+                            <span class="tag">Productivity</span>
+                        </div>
                         <p class="tool-desc" data-lang="desc-jasper">Công cụ tạo nội dung marketing chuyên nghiệp</p>
-                        <a href="https://www.jasper.ai/" target="_blank" class="tool-link" data-lang="visit">Truy cập</a>
+                        <div class="tool-actions">
+                            <a href="https://www.jasper.ai/" target="_blank" class="tool-link" data-lang="visit">Truy cập</a>
+                            <button class="info-btn" data-tool-id="jasper" aria-label="Xem hướng dẫn">
+                                <span>ℹ️</span>
+                            </button>
+                        </div>
                     </div>
-                    <div class="tool-card">
+                    <div class="tool-card" data-tool-id="copyai" data-tags="writing,ai-model,productivity">
+                        <button class="favorite-btn" aria-label="Thêm vào yêu thích">
+                            <span class="heart-icon">♡</span>
+                        </button>
                         <img src="https://www.google.com/s2/favicons?domain=www.copy.ai&sz=128" alt="Logo" class="tool-logo" onerror="this.style.display='none'; this.nextElementSibling.style.display='block';">
                         <div class="tool-icon" style="display:none;">✏️</div>
                         <h3 class="tool-name">Copy.ai</h3>
+                        <div class="tool-rating" data-tool-id="copyai">
+                            <span class="star" data-rating="1">★</span>
+                            <span class="star" data-rating="2">★</span>
+                            <span class="star" data-rating="3">★</span>
+                            <span class="star" data-rating="4">★</span>
+                            <span class="star" data-rating="5">★</span>
+                        </div>
+                        <div class="tool-tags">
+                            <span class="tag">Writing</span>
+                            <span class="tag">AI Model</span>
+                            <span class="tag">Productivity</span>
+                        </div>
                         <p class="tool-desc" data-lang="desc-copyai">Tạo nội dung sáng tạo nhanh chóng</p>
-                        <a href="https://www.copy.ai/" target="_blank" class="tool-link" data-lang="visit">Truy cập</a>
+                        <div class="tool-actions">
+                            <a href="https://www.copy.ai/" target="_blank" class="tool-link" data-lang="visit">Truy cập</a>
+                            <button class="info-btn" data-tool-id="copyai" aria-label="Xem hướng dẫn">
+                                <span>ℹ️</span>
+                            </button>
+                        </div>
                     </div>
-                    <div class="tool-card">
+                    <div class="tool-card" data-tool-id="writesonic" data-tags="writing,ai-model,productivity">
+                        <button class="favorite-btn" aria-label="Thêm vào yêu thích">
+                            <span class="heart-icon">♡</span>
+                        </button>
                         <img src="https://www.google.com/s2/favicons?domain=writesonic.com&sz=128" alt="Logo" class="tool-logo" onerror="this.style.display='none'; this.nextElementSibling.style.display='block';">
                         <div class="tool-icon" style="display:none;">📰</div>
                         <h3 class="tool-name">Writesonic</h3>
+                        <div class="tool-rating" data-tool-id="writesonic">
+                            <span class="star" data-rating="1">★</span>
+                            <span class="star" data-rating="2">★</span>
+                            <span class="star" data-rating="3">★</span>
+                            <span class="star" data-rating="4">★</span>
+                            <span class="star" data-rating="5">★</span>
+                        </div>
+                        <div class="tool-tags">
+                            <span class="tag">Writing</span>
+                            <span class="tag">AI Model</span>
+                            <span class="tag">Productivity</span>
+                        </div>
                         <p class="tool-desc" data-lang="desc-writesonic">Nền tảng sáng tạo nội dung được hỗ trợ bởi AI</p>
-                        <a href="https://writesonic.com/" target="_blank" class="tool-link" data-lang="visit">Truy cập</a>
+                        <div class="tool-actions">
+                            <a href="https://writesonic.com/" target="_blank" class="tool-link" data-lang="visit">Truy cập</a>
+                            <button class="info-btn" data-tool-id="writesonic" aria-label="Xem hướng dẫn">
+                                <span>ℹ️</span>
+                            </button>
+                        </div>
                     </div>
-                    <div class="tool-card">
+                    <div class="tool-card" data-tool-id="grammarly" data-tags="writing,english,productivity">
+                        <button class="favorite-btn" aria-label="Thêm vào yêu thích">
+                            <span class="heart-icon">♡</span>
+                        </button>
                         <img src="https://www.google.com/s2/favicons?domain=www.grammarly.com&sz=128" alt="Logo" class="tool-logo" onerror="this.style.display='none'; this.nextElementSibling.style.display='block';">
                         <div class="tool-icon" style="display:none;">🖋️</div>
                         <h3 class="tool-name">Grammarly</h3>
+                        <div class="tool-rating" data-tool-id="grammarly">
+                            <span class="star" data-rating="1">★</span>
+                            <span class="star" data-rating="2">★</span>
+                            <span class="star" data-rating="3">★</span>
+                            <span class="star" data-rating="4">★</span>
+                            <span class="star" data-rating="5">★</span>
+                        </div>
+                        <div class="tool-tags">
+                            <span class="tag">Writing</span>
+                            <span class="tag">English</span>
+                            <span class="tag">Productivity</span>
+                        </div>
                         <p class="tool-desc" data-lang="desc-grammarly">Trợ lý ngữ pháp và viết lách thông minh</p>
-                        <a href="https://www.grammarly.com/" target="_blank" class="tool-link" data-lang="visit">Truy cập</a>
+                        <div class="tool-actions">
+                            <a href="https://www.grammarly.com/" target="_blank" class="tool-link" data-lang="visit">Truy cập</a>
+                            <button class="info-btn" data-tool-id="grammarly" aria-label="Xem hướng dẫn">
+                                <span>ℹ️</span>
+                            </button>
+                        </div>
                     </div>
                 </div>
             </section>
@@ -157,26 +427,86 @@
             <section id="translation" class="tool-section">
                 <h2 class="section-title" data-lang="section-translation">🌍 Dịch thuật & Ngôn ngữ</h2>
                 <div class="tools-grid">
-                    <div class="tool-card">
+                    <div class="tool-card" data-tool-id="deepl" data-tags="translation,ai-model,productivity">
+                        <button class="favorite-btn" aria-label="Thêm vào yêu thích">
+                            <span class="heart-icon">♡</span>
+                        </button>
                         <img src="https://www.google.com/s2/favicons?domain=www.deepl.com&sz=128" alt="Logo" class="tool-logo" onerror="this.style.display='none'; this.nextElementSibling.style.display='block';">
                         <div class="tool-icon" style="display:none;">🔤</div>
                         <h3 class="tool-name">DeepL</h3>
+                        <div class="tool-rating" data-tool-id="deepl">
+                            <span class="star" data-rating="1">★</span>
+                            <span class="star" data-rating="2">★</span>
+                            <span class="star" data-rating="3">★</span>
+                            <span class="star" data-rating="4">★</span>
+                            <span class="star" data-rating="5">★</span>
+                        </div>
+                        <div class="tool-tags">
+                            <span class="tag">Translation</span>
+                            <span class="tag">AI Model</span>
+                            <span class="tag">Productivity</span>
+                        </div>
                         <p class="tool-desc" data-lang="desc-deepl">Dịch thuật chất lượng cao với mạng neural</p>
-                        <a href="https://www.deepl.com/" target="_blank" class="tool-link" data-lang="visit">Truy cập</a>
+                        <div class="tool-actions">
+                            <a href="https://www.deepl.com/" target="_blank" class="tool-link" data-lang="visit">Truy cập</a>
+                            <button class="info-btn" data-tool-id="deepl" aria-label="Xem hướng dẫn">
+                                <span>ℹ️</span>
+                            </button>
+                        </div>
                     </div>
-                    <div class="tool-card">
+                    <div class="tool-card" data-tool-id="google-translate" data-tags="translation,ai-model,productivity">
+                        <button class="favorite-btn" aria-label="Thêm vào yêu thích">
+                            <span class="heart-icon">♡</span>
+                        </button>
                         <img src="https://www.google.com/s2/favicons?domain=translate.google.com&sz=128" alt="Logo" class="tool-logo" onerror="this.style.display='none'; this.nextElementSibling.style.display='block';">
                         <div class="tool-icon" style="display:none;">🗣️</div>
                         <h3 class="tool-name">Google Translate</h3>
+                        <div class="tool-rating" data-tool-id="google-translate">
+                            <span class="star" data-rating="1">★</span>
+                            <span class="star" data-rating="2">★</span>
+                            <span class="star" data-rating="3">★</span>
+                            <span class="star" data-rating="4">★</span>
+                            <span class="star" data-rating="5">★</span>
+                        </div>
+                        <div class="tool-tags">
+                            <span class="tag">Translation</span>
+                            <span class="tag">AI Model</span>
+                            <span class="tag">Productivity</span>
+                        </div>
                         <p class="tool-desc" data-lang="desc-googletranslate">Công cụ dịch thuật được sử dụng rộng rãi nhất toàn cầu</p>
-                        <a href="https://translate.google.com/" target="_blank" class="tool-link" data-lang="visit">Truy cập</a>
+                        <div class="tool-actions">
+                            <a href="https://translate.google.com/" target="_blank" class="tool-link" data-lang="visit">Truy cập</a>
+                            <button class="info-btn" data-tool-id="google-translate" aria-label="Xem hướng dẫn">
+                                <span>ℹ️</span>
+                            </button>
+                        </div>
                     </div>
-                    <div class="tool-card">
+                    <div class="tool-card" data-tool-id="papago" data-tags="translation,ai-model,productivity">
+                        <button class="favorite-btn" aria-label="Thêm vào yêu thích">
+                            <span class="heart-icon">♡</span>
+                        </button>
                         <img src="https://www.google.com/s2/favicons?domain=papago.naver.com&sz=128" alt="Logo" class="tool-logo" onerror="this.style.display='none'; this.nextElementSibling.style.display='block';">
                         <div class="tool-icon" style="display:none;">📖</div>
                         <h3 class="tool-name">Papago</h3>
+                        <div class="tool-rating" data-tool-id="papago">
+                            <span class="star" data-rating="1">★</span>
+                            <span class="star" data-rating="2">★</span>
+                            <span class="star" data-rating="3">★</span>
+                            <span class="star" data-rating="4">★</span>
+                            <span class="star" data-rating="5">★</span>
+                        </div>
+                        <div class="tool-tags">
+                            <span class="tag">Translation</span>
+                            <span class="tag">AI Model</span>
+                            <span class="tag">Productivity</span>
+                        </div>
                         <p class="tool-desc" data-lang="desc-papago">Dịch vụ dịch thuật chuyên về ngôn ngữ châu Á</p>
-                        <a href="https://papago.naver.com/" target="_blank" class="tool-link" data-lang="visit">Truy cập</a>
+                        <div class="tool-actions">
+                            <a href="https://papago.naver.com/" target="_blank" class="tool-link" data-lang="visit">Truy cập</a>
+                            <button class="info-btn" data-tool-id="papago" aria-label="Xem hướng dẫn">
+                                <span>ℹ️</span>
+                            </button>
+                        </div>
                     </div>
                 </div>
             </section>
@@ -185,33 +515,113 @@
             <section id="video" class="tool-section">
                 <h2 class="section-title" data-lang="section-video">🎬 Tạo video AI</h2>
                 <div class="tools-grid">
-                    <div class="tool-card">
+                    <div class="tool-card" data-tool-id="runway" data-tags="video,ai-model,design">
+                        <button class="favorite-btn" aria-label="Thêm vào yêu thích">
+                            <span class="heart-icon">♡</span>
+                        </button>
                         <img src="https://www.google.com/s2/favicons?domain=runwayml.com&sz=128" alt="Logo" class="tool-logo" onerror="this.style.display='none'; this.nextElementSibling.style.display='block';">
                         <div class="tool-icon" style="display:none;">🎥</div>
                         <h3 class="tool-name">Runway</h3>
+                        <div class="tool-rating" data-tool-id="runway">
+                            <span class="star" data-rating="1">★</span>
+                            <span class="star" data-rating="2">★</span>
+                            <span class="star" data-rating="3">★</span>
+                            <span class="star" data-rating="4">★</span>
+                            <span class="star" data-rating="5">★</span>
+                        </div>
+                        <div class="tool-tags">
+                            <span class="tag">Video</span>
+                            <span class="tag">AI Model</span>
+                            <span class="tag">Design</span>
+                        </div>
                         <p class="tool-desc" data-lang="desc-runway">Nền tảng chỉnh sửa và tạo video AI</p>
-                        <a href="https://runwayml.com/" target="_blank" class="tool-link" data-lang="visit">Truy cập</a>
+                        <div class="tool-actions">
+                            <a href="https://runwayml.com/" target="_blank" class="tool-link" data-lang="visit">Truy cập</a>
+                            <button class="info-btn" data-tool-id="runway" aria-label="Xem hướng dẫn">
+                                <span>ℹ️</span>
+                            </button>
+                        </div>
                     </div>
-                    <div class="tool-card">
+                    <div class="tool-card" data-tool-id="synthesia" data-tags="video,ai-model,productivity">
+                        <button class="favorite-btn" aria-label="Thêm vào yêu thích">
+                            <span class="heart-icon">♡</span>
+                        </button>
                         <img src="https://www.google.com/s2/favicons?domain=www.synthesia.io&sz=128" alt="Logo" class="tool-logo" onerror="this.style.display='none'; this.nextElementSibling.style.display='block';">
                         <div class="tool-icon" style="display:none;">🎞️</div>
                         <h3 class="tool-name">Synthesia</h3>
+                        <div class="tool-rating" data-tool-id="synthesia">
+                            <span class="star" data-rating="1">★</span>
+                            <span class="star" data-rating="2">★</span>
+                            <span class="star" data-rating="3">★</span>
+                            <span class="star" data-rating="4">★</span>
+                            <span class="star" data-rating="5">★</span>
+                        </div>
+                        <div class="tool-tags">
+                            <span class="tag">Video</span>
+                            <span class="tag">AI Model</span>
+                            <span class="tag">Productivity</span>
+                        </div>
                         <p class="tool-desc" data-lang="desc-synthesia">Tạo video với người dẫn ảo AI</p>
-                        <a href="https://www.synthesia.io/" target="_blank" class="tool-link" data-lang="visit">Truy cập</a>
+                        <div class="tool-actions">
+                            <a href="https://www.synthesia.io/" target="_blank" class="tool-link" data-lang="visit">Truy cập</a>
+                            <button class="info-btn" data-tool-id="synthesia" aria-label="Xem hướng dẫn">
+                                <span>ℹ️</span>
+                            </button>
+                        </div>
                     </div>
-                    <div class="tool-card">
+                    <div class="tool-card" data-tool-id="pictory" data-tags="video,ai-model,productivity">
+                        <button class="favorite-btn" aria-label="Thêm vào yêu thích">
+                            <span class="heart-icon">♡</span>
+                        </button>
                         <img src="https://www.google.com/s2/favicons?domain=pictory.ai&sz=128" alt="Logo" class="tool-logo" onerror="this.style.display='none'; this.nextElementSibling.style.display='block';">
                         <div class="tool-icon" style="display:none;">📹</div>
                         <h3 class="tool-name">Pictory</h3>
+                        <div class="tool-rating" data-tool-id="pictory">
+                            <span class="star" data-rating="1">★</span>
+                            <span class="star" data-rating="2">★</span>
+                            <span class="star" data-rating="3">★</span>
+                            <span class="star" data-rating="4">★</span>
+                            <span class="star" data-rating="5">★</span>
+                        </div>
+                        <div class="tool-tags">
+                            <span class="tag">Video</span>
+                            <span class="tag">AI Model</span>
+                            <span class="tag">Productivity</span>
+                        </div>
                         <p class="tool-desc" data-lang="desc-pictory">Công cụ chuyển văn bản thành video</p>
-                        <a href="https://pictory.ai/" target="_blank" class="tool-link" data-lang="visit">Truy cập</a>
+                        <div class="tool-actions">
+                            <a href="https://pictory.ai/" target="_blank" class="tool-link" data-lang="visit">Truy cập</a>
+                            <button class="info-btn" data-tool-id="pictory" aria-label="Xem hướng dẫn">
+                                <span>ℹ️</span>
+                            </button>
+                        </div>
                     </div>
-                    <div class="tool-card">
+                    <div class="tool-card" data-tool-id="descript" data-tags="video,transcription,productivity">
+                        <button class="favorite-btn" aria-label="Thêm vào yêu thích">
+                            <span class="heart-icon">♡</span>
+                        </button>
                         <img src="https://www.google.com/s2/favicons?domain=www.descript.com&sz=128" alt="Logo" class="tool-logo" onerror="this.style.display='none'; this.nextElementSibling.style.display='block';">
                         <div class="tool-icon" style="display:none;">🎬</div>
                         <h3 class="tool-name">Descript</h3>
+                        <div class="tool-rating" data-tool-id="descript">
+                            <span class="star" data-rating="1">★</span>
+                            <span class="star" data-rating="2">★</span>
+                            <span class="star" data-rating="3">★</span>
+                            <span class="star" data-rating="4">★</span>
+                            <span class="star" data-rating="5">★</span>
+                        </div>
+                        <div class="tool-tags">
+                            <span class="tag">Video</span>
+                            <span class="tag">Transcription</span>
+                            <span class="tag">Productivity</span>
+                        </div>
                         <p class="tool-desc" data-lang="desc-descript">Công cụ chỉnh sửa video và podcast</p>
-                        <a href="https://www.descript.com/" target="_blank" class="tool-link" data-lang="visit">Truy cập</a>
+                        <div class="tool-actions">
+                            <a href="https://www.descript.com/" target="_blank" class="tool-link" data-lang="visit">Truy cập</a>
+                            <button class="info-btn" data-tool-id="descript" aria-label="Xem hướng dẫn">
+                                <span>ℹ️</span>
+                            </button>
+                        </div>
                     </div>
                 </div>
             </section>
@@ -220,33 +630,113 @@
             <section id="visual" class="tool-section">
                 <h2 class="section-title" data-lang="section-visual">🎨 Tạo ảnh / Thiết kế</h2>
                 <div class="tools-grid">
-                    <div class="tool-card">
+                    <div class="tool-card" data-tool-id="midjourney" data-tags="image,ai-model,design">
+                        <button class="favorite-btn" aria-label="Thêm vào yêu thích">
+                            <span class="heart-icon">♡</span>
+                        </button>
                         <img src="https://www.google.com/s2/favicons?domain=www.midjourney.com&sz=128" alt="Logo" class="tool-logo" onerror="this.style.display='none'; this.nextElementSibling.style.display='block';">
                         <div class="tool-icon" style="display:none;">🖼️</div>
                         <h3 class="tool-name">Midjourney</h3>
+                        <div class="tool-rating" data-tool-id="midjourney">
+                            <span class="star" data-rating="1">★</span>
+                            <span class="star" data-rating="2">★</span>
+                            <span class="star" data-rating="3">★</span>
+                            <span class="star" data-rating="4">★</span>
+                            <span class="star" data-rating="5">★</span>
+                        </div>
+                        <div class="tool-tags">
+                            <span class="tag">Image</span>
+                            <span class="tag">AI Model</span>
+                            <span class="tag">Design</span>
+                        </div>
                         <p class="tool-desc" data-lang="desc-midjourney">Công cụ tạo nghệ thuật AI hàng đầu</p>
-                        <a href="https://www.midjourney.com/" target="_blank" class="tool-link" data-lang="visit">Truy cập</a>
+                        <div class="tool-actions">
+                            <a href="https://www.midjourney.com/" target="_blank" class="tool-link" data-lang="visit">Truy cập</a>
+                            <button class="info-btn" data-tool-id="midjourney" aria-label="Xem hướng dẫn">
+                                <span>ℹ️</span>
+                            </button>
+                        </div>
                     </div>
-                    <div class="tool-card">
+                    <div class="tool-card" data-tool-id="dalle" data-tags="image,ai-model,design">
+                        <button class="favorite-btn" aria-label="Thêm vào yêu thích">
+                            <span class="heart-icon">♡</span>
+                        </button>
                         <img src="https://www.google.com/s2/favicons?domain=openai.com&sz=128" alt="Logo" class="tool-logo" onerror="this.style.display='none'; this.nextElementSibling.style.display='block';">
                         <div class="tool-icon" style="display:none;">🎨</div>
                         <h3 class="tool-name">DALL-E 3</h3>
+                        <div class="tool-rating" data-tool-id="dalle">
+                            <span class="star" data-rating="1">★</span>
+                            <span class="star" data-rating="2">★</span>
+                            <span class="star" data-rating="3">★</span>
+                            <span class="star" data-rating="4">★</span>
+                            <span class="star" data-rating="5">★</span>
+                        </div>
+                        <div class="tool-tags">
+                            <span class="tag">Image</span>
+                            <span class="tag">AI Model</span>
+                            <span class="tag">Design</span>
+                        </div>
                         <p class="tool-desc" data-lang="desc-dalle">Mô hình tạo ảnh của OpenAI</p>
-                        <a href="https://openai.com/dall-e-3" target="_blank" class="tool-link" data-lang="visit">Truy cập</a>
+                        <div class="tool-actions">
+                            <a href="https://openai.com/dall-e-3" target="_blank" class="tool-link" data-lang="visit">Truy cập</a>
+                            <button class="info-btn" data-tool-id="dalle" aria-label="Xem hướng dẫn">
+                                <span>ℹ️</span>
+                            </button>
+                        </div>
                     </div>
-                    <div class="tool-card">
+                    <div class="tool-card" data-tool-id="stable-diffusion" data-tags="image,ai-model,design">
+                        <button class="favorite-btn" aria-label="Thêm vào yêu thích">
+                            <span class="heart-icon">♡</span>
+                        </button>
                         <img src="https://www.google.com/s2/favicons?domain=stability.ai&sz=128" alt="Logo" class="tool-logo" onerror="this.style.display='none'; this.nextElementSibling.style.display='block';">
                         <div class="tool-icon" style="display:none;">🖌️</div>
                         <h3 class="tool-name">Stable Diffusion</h3>
+                        <div class="tool-rating" data-tool-id="stable-diffusion">
+                            <span class="star" data-rating="1">★</span>
+                            <span class="star" data-rating="2">★</span>
+                            <span class="star" data-rating="3">★</span>
+                            <span class="star" data-rating="4">★</span>
+                            <span class="star" data-rating="5">★</span>
+                        </div>
+                        <div class="tool-tags">
+                            <span class="tag">Image</span>
+                            <span class="tag">AI Model</span>
+                            <span class="tag">Design</span>
+                        </div>
                         <p class="tool-desc" data-lang="desc-stablediffusion">Tạo ảnh AI mã nguồn mở</p>
-                        <a href="https://stability.ai/" target="_blank" class="tool-link" data-lang="visit">Truy cập</a>
+                        <div class="tool-actions">
+                            <a href="https://stability.ai/" target="_blank" class="tool-link" data-lang="visit">Truy cập</a>
+                            <button class="info-btn" data-tool-id="stable-diffusion" aria-label="Xem hướng dẫn">
+                                <span>ℹ️</span>
+                            </button>
+                        </div>
                     </div>
-                    <div class="tool-card">
+                    <div class="tool-card" data-tool-id="canva" data-tags="image,design,productivity">
+                        <button class="favorite-btn" aria-label="Thêm vào yêu thích">
+                            <span class="heart-icon">♡</span>
+                        </button>
                         <img src="https://www.google.com/s2/favicons?domain=www.canva.com&sz=128" alt="Logo" class="tool-logo" onerror="this.style.display='none'; this.nextElementSibling.style.display='block';">
                         <div class="tool-icon" style="display:none;">🌟</div>
                         <h3 class="tool-name">Canva AI</h3>
+                        <div class="tool-rating" data-tool-id="canva">
+                            <span class="star" data-rating="1">★</span>
+                            <span class="star" data-rating="2">★</span>
+                            <span class="star" data-rating="3">★</span>
+                            <span class="star" data-rating="4">★</span>
+                            <span class="star" data-rating="5">★</span>
+                        </div>
+                        <div class="tool-tags">
+                            <span class="tag">Image</span>
+                            <span class="tag">Design</span>
+                            <span class="tag">Productivity</span>
+                        </div>
                         <p class="tool-desc" data-lang="desc-canva">Tính năng AI của nền tảng thiết kế trực tuyến</p>
-                        <a href="https://www.canva.com/ai-image-generator/" target="_blank" class="tool-link" data-lang="visit">Truy cập</a>
+                        <div class="tool-actions">
+                            <a href="https://www.canva.com/ai-image-generator/" target="_blank" class="tool-link" data-lang="visit">Truy cập</a>
+                            <button class="info-btn" data-tool-id="canva" aria-label="Xem hướng dẫn">
+                                <span>ℹ️</span>
+                            </button>
+                        </div>
                     </div>
                 </div>
             </section>
@@ -255,26 +745,86 @@
             <section id="image-editing" class="tool-section">
                 <h2 class="section-title" data-lang="section-image-editing">✨ Chỉnh sửa ảnh / Ảnh chân dung</h2>
                 <div class="tools-grid">
-                    <div class="tool-card">
+                    <div class="tool-card" data-tool-id="removebg" data-tags="image,design,productivity">
+                        <button class="favorite-btn" aria-label="Thêm vào yêu thích">
+                            <span class="heart-icon">♡</span>
+                        </button>
                         <img src="https://www.google.com/s2/favicons?domain=www.remove.bg&sz=128" alt="Logo" class="tool-logo" onerror="this.style.display='none'; this.nextElementSibling.style.display='block';">
                         <div class="tool-icon" style="display:none;">🔧</div>
                         <h3 class="tool-name">Remove.bg</h3>
+                        <div class="tool-rating" data-tool-id="removebg">
+                            <span class="star" data-rating="1">★</span>
+                            <span class="star" data-rating="2">★</span>
+                            <span class="star" data-rating="3">★</span>
+                            <span class="star" data-rating="4">★</span>
+                            <span class="star" data-rating="5">★</span>
+                        </div>
+                        <div class="tool-tags">
+                            <span class="tag">Image</span>
+                            <span class="tag">Design</span>
+                            <span class="tag">Productivity</span>
+                        </div>
                         <p class="tool-desc" data-lang="desc-removebg">Công cụ xóa phông nền AI tự động</p>
-                        <a href="https://www.remove.bg/" target="_blank" class="tool-link" data-lang="visit">Truy cập</a>
+                        <div class="tool-actions">
+                            <a href="https://www.remove.bg/" target="_blank" class="tool-link" data-lang="visit">Truy cập</a>
+                            <button class="info-btn" data-tool-id="removebg" aria-label="Xem hướng dẫn">
+                                <span>ℹ️</span>
+                            </button>
+                        </div>
                     </div>
-                    <div class="tool-card">
+                    <div class="tool-card" data-tool-id="photor" data-tags="image,ai-model,career">
+                        <button class="favorite-btn" aria-label="Thêm vào yêu thích">
+                            <span class="heart-icon">♡</span>
+                        </button>
                         <img src="https://www.google.com/s2/favicons?domain=www.fotor.com&sz=128" alt="Logo" class="tool-logo" onerror="this.style.display='none'; this.nextElementSibling.style.display='block';">
                         <div class="tool-icon" style="display:none;">📸</div>
                         <h3 class="tool-name">Photor AI</h3>
+                        <div class="tool-rating" data-tool-id="photor">
+                            <span class="star" data-rating="1">★</span>
+                            <span class="star" data-rating="2">★</span>
+                            <span class="star" data-rating="3">★</span>
+                            <span class="star" data-rating="4">★</span>
+                            <span class="star" data-rating="5">★</span>
+                        </div>
+                        <div class="tool-tags">
+                            <span class="tag">Image</span>
+                            <span class="tag">AI Model</span>
+                            <span class="tag">Career</span>
+                        </div>
                         <p class="tool-desc" data-lang="desc-photorai">Tạo ảnh chân dung AI</p>
-                        <a href="https://www.fotor.com/features/ai-headshot-generator/" target="_blank" class="tool-link" data-lang="visit">Truy cập</a>
+                        <div class="tool-actions">
+                            <a href="https://www.fotor.com/features/ai-headshot-generator/" target="_blank" class="tool-link" data-lang="visit">Truy cập</a>
+                            <button class="info-btn" data-tool-id="photor" aria-label="Xem hướng dẫn">
+                                <span>ℹ️</span>
+                            </button>
+                        </div>
                     </div>
-                    <div class="tool-card">
+                    <div class="tool-card" data-tool-id="remini" data-tags="image,ai-model,productivity">
+                        <button class="favorite-btn" aria-label="Thêm vào yêu thích">
+                            <span class="heart-icon">♡</span>
+                        </button>
                         <img src="https://www.google.com/s2/favicons?domain=remini.ai&sz=128" alt="Logo" class="tool-logo" onerror="this.style.display='none'; this.nextElementSibling.style.display='block';">
                         <div class="tool-icon" style="display:none;">🎭</div>
                         <h3 class="tool-name">Remini</h3>
+                        <div class="tool-rating" data-tool-id="remini">
+                            <span class="star" data-rating="1">★</span>
+                            <span class="star" data-rating="2">★</span>
+                            <span class="star" data-rating="3">★</span>
+                            <span class="star" data-rating="4">★</span>
+                            <span class="star" data-rating="5">★</span>
+                        </div>
+                        <div class="tool-tags">
+                            <span class="tag">Image</span>
+                            <span class="tag">AI Model</span>
+                            <span class="tag">Productivity</span>
+                        </div>
                         <p class="tool-desc" data-lang="desc-remini">Nâng cao và phục hồi ảnh</p>
-                        <a href="https://remini.ai/" target="_blank" class="tool-link" data-lang="visit">Truy cập</a>
+                        <div class="tool-actions">
+                            <a href="https://remini.ai/" target="_blank" class="tool-link" data-lang="visit">Truy cập</a>
+                            <button class="info-btn" data-tool-id="remini" aria-label="Xem hướng dẫn">
+                                <span>ℹ️</span>
+                            </button>
+                        </div>
                     </div>
                 </div>
             </section>
@@ -283,33 +833,113 @@
             <section id="documents" class="tool-section">
                 <h2 class="section-title" data-lang="section-documents">📄 Tài liệu / PPT / PDF</h2>
                 <div class="tools-grid">
-                    <div class="tool-card">
+                    <div class="tool-card" data-tool-id="gamma" data-tags="ppt,ai-model,productivity">
+                        <button class="favorite-btn" aria-label="Thêm vào yêu thích">
+                            <span class="heart-icon">♡</span>
+                        </button>
                         <img src="https://www.google.com/s2/favicons?domain=gamma.app&sz=128" alt="Logo" class="tool-logo" onerror="this.style.display='none'; this.nextElementSibling.style.display='block';">
                         <div class="tool-icon" style="display:none;">📊</div>
                         <h3 class="tool-name">Gamma</h3>
+                        <div class="tool-rating" data-tool-id="gamma">
+                            <span class="star" data-rating="1">★</span>
+                            <span class="star" data-rating="2">★</span>
+                            <span class="star" data-rating="3">★</span>
+                            <span class="star" data-rating="4">★</span>
+                            <span class="star" data-rating="5">★</span>
+                        </div>
+                        <div class="tool-tags">
+                            <span class="tag">PPT</span>
+                            <span class="tag">AI Model</span>
+                            <span class="tag">Productivity</span>
+                        </div>
                         <p class="tool-desc" data-lang="desc-gamma">Tạo bài thuyết trình với AI</p>
-                        <a href="https://gamma.app/" target="_blank" class="tool-link" data-lang="visit">Truy cập</a>
+                        <div class="tool-actions">
+                            <a href="https://gamma.app/" target="_blank" class="tool-link" data-lang="visit">Truy cập</a>
+                            <button class="info-btn" data-tool-id="gamma" aria-label="Xem hướng dẫn">
+                                <span>ℹ️</span>
+                            </button>
+                        </div>
                     </div>
-                    <div class="tool-card">
+                    <div class="tool-card" data-tool-id="beautiful" data-tags="ppt,design,productivity">
+                        <button class="favorite-btn" aria-label="Thêm vào yêu thích">
+                            <span class="heart-icon">♡</span>
+                        </button>
                         <img src="https://www.google.com/s2/favicons?domain=www.beautiful.ai&sz=128" alt="Logo" class="tool-logo" onerror="this.style.display='none'; this.nextElementSibling.style.display='block';">
                         <div class="tool-icon" style="display:none;">📑</div>
                         <h3 class="tool-name">Beautiful.ai</h3>
+                        <div class="tool-rating" data-tool-id="beautiful">
+                            <span class="star" data-rating="1">★</span>
+                            <span class="star" data-rating="2">★</span>
+                            <span class="star" data-rating="3">★</span>
+                            <span class="star" data-rating="4">★</span>
+                            <span class="star" data-rating="5">★</span>
+                        </div>
+                        <div class="tool-tags">
+                            <span class="tag">PPT</span>
+                            <span class="tag">Design</span>
+                            <span class="tag">Productivity</span>
+                        </div>
                         <p class="tool-desc" data-lang="desc-beautiful">Trợ lý thiết kế PPT thông minh</p>
-                        <a href="https://www.beautiful.ai/" target="_blank" class="tool-link" data-lang="visit">Truy cập</a>
+                        <div class="tool-actions">
+                            <a href="https://www.beautiful.ai/" target="_blank" class="tool-link" data-lang="visit">Truy cập</a>
+                            <button class="info-btn" data-tool-id="beautiful" aria-label="Xem hướng dẫn">
+                                <span>ℹ️</span>
+                            </button>
+                        </div>
                     </div>
-                    <div class="tool-card">
+                    <div class="tool-card" data-tool-id="chatpdf" data-tags="pdf,ai-model,productivity">
+                        <button class="favorite-btn" aria-label="Thêm vào yêu thích">
+                            <span class="heart-icon">♡</span>
+                        </button>
                         <img src="https://www.google.com/s2/favicons?domain=www.chatpdf.com&sz=128" alt="Logo" class="tool-logo" onerror="this.style.display='none'; this.nextElementSibling.style.display='block';">
                         <div class="tool-icon" style="display:none;">📋</div>
                         <h3 class="tool-name">ChatPDF</h3>
+                        <div class="tool-rating" data-tool-id="chatpdf">
+                            <span class="star" data-rating="1">★</span>
+                            <span class="star" data-rating="2">★</span>
+                            <span class="star" data-rating="3">★</span>
+                            <span class="star" data-rating="4">★</span>
+                            <span class="star" data-rating="5">★</span>
+                        </div>
+                        <div class="tool-tags">
+                            <span class="tag">PDF</span>
+                            <span class="tag">AI Model</span>
+                            <span class="tag">Productivity</span>
+                        </div>
                         <p class="tool-desc" data-lang="desc-chatpdf">Trò chuyện với PDF, trích xuất thông tin nhanh chóng</p>
-                        <a href="https://www.chatpdf.com/" target="_blank" class="tool-link" data-lang="visit">Truy cập</a>
+                        <div class="tool-actions">
+                            <a href="https://www.chatpdf.com/" target="_blank" class="tool-link" data-lang="visit">Truy cập</a>
+                            <button class="info-btn" data-tool-id="chatpdf" aria-label="Xem hướng dẫn">
+                                <span>ℹ️</span>
+                            </button>
+                        </div>
                     </div>
-                    <div class="tool-card">
+                    <div class="tool-card" data-tool-id="notion" data-tags="documents,productivity,ai-model">
+                        <button class="favorite-btn" aria-label="Thêm vào yêu thích">
+                            <span class="heart-icon">♡</span>
+                        </button>
                         <img src="https://www.google.com/s2/favicons?domain=www.notion.so&sz=128" alt="Logo" class="tool-logo" onerror="this.style.display='none'; this.nextElementSibling.style.display='block';">
                         <div class="tool-icon" style="display:none;">📝</div>
                         <h3 class="tool-name">Notion AI</h3>
+                        <div class="tool-rating" data-tool-id="notion">
+                            <span class="star" data-rating="1">★</span>
+                            <span class="star" data-rating="2">★</span>
+                            <span class="star" data-rating="3">★</span>
+                            <span class="star" data-rating="4">★</span>
+                            <span class="star" data-rating="5">★</span>
+                        </div>
+                        <div class="tool-tags">
+                            <span class="tag">Documents</span>
+                            <span class="tag">Productivity</span>
+                            <span class="tag">AI Model</span>
+                        </div>
                         <p class="tool-desc" data-lang="desc-notion">Ghi chú thông minh và quản lý tài liệu</p>
-                        <a href="https://www.notion.so/product/ai" target="_blank" class="tool-link" data-lang="visit">Truy cập</a>
+                        <div class="tool-actions">
+                            <a href="https://www.notion.so/product/ai" target="_blank" class="tool-link" data-lang="visit">Truy cập</a>
+                            <button class="info-btn" data-tool-id="notion" aria-label="Xem hướng dẫn">
+                                <span>ℹ️</span>
+                            </button>
+                        </div>
                     </div>
                 </div>
             </section>
@@ -318,26 +948,86 @@
             <section id="career" class="tool-section">
                 <h2 class="section-title" data-lang="section-career">💼 Nghề nghiệp / CV / Phỏng vấn</h2>
                 <div class="tools-grid">
-                    <div class="tool-card">
+                    <div class="tool-card" data-tool-id="resumeio" data-tags="career,resume,productivity">
+                        <button class="favorite-btn" aria-label="Thêm vào yêu thích">
+                            <span class="heart-icon">♡</span>
+                        </button>
                         <img src="https://www.google.com/s2/favicons?domain=resume.io&sz=128" alt="Logo" class="tool-logo" onerror="this.style.display='none'; this.nextElementSibling.style.display='block';">
                         <div class="tool-icon" style="display:none;">📄</div>
                         <h3 class="tool-name">Resume.io</h3>
+                        <div class="tool-rating" data-tool-id="resumeio">
+                            <span class="star" data-rating="1">★</span>
+                            <span class="star" data-rating="2">★</span>
+                            <span class="star" data-rating="3">★</span>
+                            <span class="star" data-rating="4">★</span>
+                            <span class="star" data-rating="5">★</span>
+                        </div>
+                        <div class="tool-tags">
+                            <span class="tag">Career</span>
+                            <span class="tag">Resume</span>
+                            <span class="tag">Productivity</span>
+                        </div>
                         <p class="tool-desc" data-lang="desc-resumeio">Công cụ tạo CV chuyên nghiệp</p>
-                        <a href="https://resume.io/" target="_blank" class="tool-link" data-lang="visit">Truy cập</a>
+                        <div class="tool-actions">
+                            <a href="https://resume.io/" target="_blank" class="tool-link" data-lang="visit">Truy cập</a>
+                            <button class="info-btn" data-tool-id="resumeio" aria-label="Xem hướng dẫn">
+                                <span>ℹ️</span>
+                            </button>
+                        </div>
                     </div>
-                    <div class="tool-card">
+                    <div class="tool-card" data-tool-id="kickresume" data-tags="career,resume,ai-model">
+                        <button class="favorite-btn" aria-label="Thêm vào yêu thích">
+                            <span class="heart-icon">♡</span>
+                        </button>
                         <img src="https://www.google.com/s2/favicons?domain=www.kickresume.com&sz=128" alt="Logo" class="tool-logo" onerror="this.style.display='none'; this.nextElementSibling.style.display='block';">
                         <div class="tool-icon" style="display:none;">💡</div>
                         <h3 class="tool-name">Kickresume</h3>
+                        <div class="tool-rating" data-tool-id="kickresume">
+                            <span class="star" data-rating="1">★</span>
+                            <span class="star" data-rating="2">★</span>
+                            <span class="star" data-rating="3">★</span>
+                            <span class="star" data-rating="4">★</span>
+                            <span class="star" data-rating="5">★</span>
+                        </div>
+                        <div class="tool-tags">
+                            <span class="tag">Career</span>
+                            <span class="tag">Resume</span>
+                            <span class="tag">AI Model</span>
+                        </div>
                         <p class="tool-desc" data-lang="desc-kickresume">Tạo CV và thư xin việc bằng AI</p>
-                        <a href="https://www.kickresume.com/" target="_blank" class="tool-link" data-lang="visit">Truy cập</a>
+                        <div class="tool-actions">
+                            <a href="https://www.kickresume.com/" target="_blank" class="tool-link" data-lang="visit">Truy cập</a>
+                            <button class="info-btn" data-tool-id="kickresume" aria-label="Xem hướng dẫn">
+                                <span>ℹ️</span>
+                            </button>
+                        </div>
                     </div>
-                    <div class="tool-card">
+                    <div class="tool-card" data-tool-id="interviewai" data-tags="career,ai-model,learning">
+                        <button class="favorite-btn" aria-label="Thêm vào yêu thích">
+                            <span class="heart-icon">♡</span>
+                        </button>
                         <img src="https://www.google.com/s2/favicons?domain=interviewai.me&sz=128" alt="Logo" class="tool-logo" onerror="this.style.display='none'; this.nextElementSibling.style.display='block';">
                         <div class="tool-icon" style="display:none;">🎯</div>
                         <h3 class="tool-name">InterviewAI</h3>
+                        <div class="tool-rating" data-tool-id="interviewai">
+                            <span class="star" data-rating="1">★</span>
+                            <span class="star" data-rating="2">★</span>
+                            <span class="star" data-rating="3">★</span>
+                            <span class="star" data-rating="4">★</span>
+                            <span class="star" data-rating="5">★</span>
+                        </div>
+                        <div class="tool-tags">
+                            <span class="tag">Career</span>
+                            <span class="tag">AI Model</span>
+                            <span class="tag">Learning</span>
+                        </div>
                         <p class="tool-desc" data-lang="desc-interviewai">Nền tảng luyện tập phỏng vấn mô phỏng</p>
-                        <a href="https://interviewai.me/" target="_blank" class="tool-link" data-lang="visit">Truy cập</a>
+                        <div class="tool-actions">
+                            <a href="https://interviewai.me/" target="_blank" class="tool-link" data-lang="visit">Truy cập</a>
+                            <button class="info-btn" data-tool-id="interviewai" aria-label="Xem hướng dẫn">
+                                <span>ℹ️</span>
+                            </button>
+                        </div>
                     </div>
                 </div>
             </section>
@@ -346,33 +1036,113 @@
             <section id="learning" class="tool-section">
                 <h2 class="section-title" data-lang="section-learning">📚 Học tập / Tiếng Anh</h2>
                 <div class="tools-grid">
-                    <div class="tool-card">
+                    <div class="tool-card" data-tool-id="elsa" data-tags="learning,english,ai-model">
+                        <button class="favorite-btn" aria-label="Thêm vào yêu thích">
+                            <span class="heart-icon">♡</span>
+                        </button>
                         <img src="https://www.google.com/s2/favicons?domain=elsaspeak.com&sz=128" alt="Logo" class="tool-logo" onerror="this.style.display='none'; this.nextElementSibling.style.display='block';">
                         <div class="tool-icon" style="display:none;">🗣️</div>
                         <h3 class="tool-name">Elsa Speak</h3>
+                        <div class="tool-rating" data-tool-id="elsa">
+                            <span class="star" data-rating="1">★</span>
+                            <span class="star" data-rating="2">★</span>
+                            <span class="star" data-rating="3">★</span>
+                            <span class="star" data-rating="4">★</span>
+                            <span class="star" data-rating="5">★</span>
+                        </div>
+                        <div class="tool-tags">
+                            <span class="tag">Learning</span>
+                            <span class="tag">English</span>
+                            <span class="tag">AI Model</span>
+                        </div>
                         <p class="tool-desc" data-lang="desc-elsa">Luyện phát âm tiếng Anh với AI</p>
-                        <a href="https://elsaspeak.com/" target="_blank" class="tool-link" data-lang="visit">Truy cập</a>
+                        <div class="tool-actions">
+                            <a href="https://elsaspeak.com/" target="_blank" class="tool-link" data-lang="visit">Truy cập</a>
+                            <button class="info-btn" data-tool-id="elsa" aria-label="Xem hướng dẫn">
+                                <span>ℹ️</span>
+                            </button>
+                        </div>
                     </div>
-                    <div class="tool-card">
+                    <div class="tool-card" data-tool-id="duolingo" data-tags="learning,english,ai-model">
+                        <button class="favorite-btn" aria-label="Thêm vào yêu thích">
+                            <span class="heart-icon">♡</span>
+                        </button>
                         <img src="https://www.google.com/s2/favicons?domain=www.duolingo.com&sz=128" alt="Logo" class="tool-logo" onerror="this.style.display='none'; this.nextElementSibling.style.display='block';">
                         <div class="tool-icon" style="display:none;">📖</div>
                         <h3 class="tool-name">Duolingo</h3>
+                        <div class="tool-rating" data-tool-id="duolingo">
+                            <span class="star" data-rating="1">★</span>
+                            <span class="star" data-rating="2">★</span>
+                            <span class="star" data-rating="3">★</span>
+                            <span class="star" data-rating="4">★</span>
+                            <span class="star" data-rating="5">★</span>
+                        </div>
+                        <div class="tool-tags">
+                            <span class="tag">Learning</span>
+                            <span class="tag">English</span>
+                            <span class="tag">AI Model</span>
+                        </div>
                         <p class="tool-desc" data-lang="desc-duolingo">Ứng dụng học ngôn ngữ được hỗ trợ bởi AI</p>
-                        <a href="https://www.duolingo.com/" target="_blank" class="tool-link" data-lang="visit">Truy cập</a>
+                        <div class="tool-actions">
+                            <a href="https://www.duolingo.com/" target="_blank" class="tool-link" data-lang="visit">Truy cập</a>
+                            <button class="info-btn" data-tool-id="duolingo" aria-label="Xem hướng dẫn">
+                                <span>ℹ️</span>
+                            </button>
+                        </div>
                     </div>
-                    <div class="tool-card">
+                    <div class="tool-card" data-tool-id="quizlet" data-tags="learning,ai-model,productivity">
+                        <button class="favorite-btn" aria-label="Thêm vào yêu thích">
+                            <span class="heart-icon">♡</span>
+                        </button>
                         <img src="https://www.google.com/s2/favicons?domain=quizlet.com&sz=128" alt="Logo" class="tool-logo" onerror="this.style.display='none'; this.nextElementSibling.style.display='block';">
                         <div class="tool-icon" style="display:none;">🎓</div>
                         <h3 class="tool-name">Quizlet AI</h3>
+                        <div class="tool-rating" data-tool-id="quizlet">
+                            <span class="star" data-rating="1">★</span>
+                            <span class="star" data-rating="2">★</span>
+                            <span class="star" data-rating="3">★</span>
+                            <span class="star" data-rating="4">★</span>
+                            <span class="star" data-rating="5">★</span>
+                        </div>
+                        <div class="tool-tags">
+                            <span class="tag">Learning</span>
+                            <span class="tag">AI Model</span>
+                            <span class="tag">Productivity</span>
+                        </div>
                         <p class="tool-desc" data-lang="desc-quizlet">Thẻ học tập thông minh và bài kiểm tra</p>
-                        <a href="https://quizlet.com/" target="_blank" class="tool-link" data-lang="visit">Truy cập</a>
+                        <div class="tool-actions">
+                            <a href="https://quizlet.com/" target="_blank" class="tool-link" data-lang="visit">Truy cập</a>
+                            <button class="info-btn" data-tool-id="quizlet" aria-label="Xem hướng dẫn">
+                                <span>ℹ️</span>
+                            </button>
+                        </div>
                     </div>
-                    <div class="tool-card">
+                    <div class="tool-card" data-tool-id="khan" data-tags="learning,ai-model,productivity">
+                        <button class="favorite-btn" aria-label="Thêm vào yêu thích">
+                            <span class="heart-icon">♡</span>
+                        </button>
                         <img src="https://www.google.com/s2/favicons?domain=www.khanacademy.org&sz=128" alt="Logo" class="tool-logo" onerror="this.style.display='none'; this.nextElementSibling.style.display='block';">
                         <div class="tool-icon" style="display:none;">🧠</div>
                         <h3 class="tool-name">Khan Academy</h3>
+                        <div class="tool-rating" data-tool-id="khan">
+                            <span class="star" data-rating="1">★</span>
+                            <span class="star" data-rating="2">★</span>
+                            <span class="star" data-rating="3">★</span>
+                            <span class="star" data-rating="4">★</span>
+                            <span class="star" data-rating="5">★</span>
+                        </div>
+                        <div class="tool-tags">
+                            <span class="tag">Learning</span>
+                            <span class="tag">AI Model</span>
+                            <span class="tag">Productivity</span>
+                        </div>
                         <p class="tool-desc" data-lang="desc-khan">Nền tảng học trực tuyến miễn phí</p>
-                        <a href="https://www.khanacademy.org/" target="_blank" class="tool-link" data-lang="visit">Truy cập</a>
+                        <div class="tool-actions">
+                            <a href="https://www.khanacademy.org/" target="_blank" class="tool-link" data-lang="visit">Truy cập</a>
+                            <button class="info-btn" data-tool-id="khan" aria-label="Xem hướng dẫn">
+                                <span>ℹ️</span>
+                            </button>
+                        </div>
                     </div>
                 </div>
             </section>
@@ -381,47 +1151,167 @@
             <section id="code" class="tool-section">
                 <h2 class="section-title" data-lang="section-code">💻 Lập trình / Website / Tự động hóa</h2>
                 <div class="tools-grid">
-                    <div class="tool-card">
+                    <div class="tool-card" data-tool-id="copilot" data-tags="code,ai-model,productivity">
+                        <button class="favorite-btn" aria-label="Thêm vào yêu thích">
+                            <span class="heart-icon">♡</span>
+                        </button>
                         <img src="https://www.google.com/s2/favicons?domain=github.com&sz=128" alt="Logo" class="tool-logo" onerror="this.style.display='none'; this.nextElementSibling.style.display='block';">
                         <div class="tool-icon" style="display:none;">🤖</div>
                         <h3 class="tool-name">GitHub Copilot</h3>
+                        <div class="tool-rating" data-tool-id="copilot">
+                            <span class="star" data-rating="1">★</span>
+                            <span class="star" data-rating="2">★</span>
+                            <span class="star" data-rating="3">★</span>
+                            <span class="star" data-rating="4">★</span>
+                            <span class="star" data-rating="5">★</span>
+                        </div>
+                        <div class="tool-tags">
+                            <span class="tag">Code</span>
+                            <span class="tag">AI Model</span>
+                            <span class="tag">Productivity</span>
+                        </div>
                         <p class="tool-desc" data-lang="desc-copilot">Trợ lý hoàn thiện mã AI</p>
-                        <a href="https://github.com/features/copilot" target="_blank" class="tool-link" data-lang="visit">Truy cập</a>
+                        <div class="tool-actions">
+                            <a href="https://github.com/features/copilot" target="_blank" class="tool-link" data-lang="visit">Truy cập</a>
+                            <button class="info-btn" data-tool-id="copilot" aria-label="Xem hướng dẫn">
+                                <span>ℹ️</span>
+                            </button>
+                        </div>
                     </div>
-                    <div class="tool-card">
+                    <div class="tool-card" data-tool-id="cursor" data-tags="code,ai-model,productivity">
+                        <button class="favorite-btn" aria-label="Thêm vào yêu thích">
+                            <span class="heart-icon">♡</span>
+                        </button>
                         <img src="https://www.google.com/s2/favicons?domain=cursor.sh&sz=128" alt="Logo" class="tool-logo" onerror="this.style.display='none'; this.nextElementSibling.style.display='block';">
                         <div class="tool-icon" style="display:none;">⚡</div>
                         <h3 class="tool-name">Cursor</h3>
+                        <div class="tool-rating" data-tool-id="cursor">
+                            <span class="star" data-rating="1">★</span>
+                            <span class="star" data-rating="2">★</span>
+                            <span class="star" data-rating="3">★</span>
+                            <span class="star" data-rating="4">★</span>
+                            <span class="star" data-rating="5">★</span>
+                        </div>
+                        <div class="tool-tags">
+                            <span class="tag">Code</span>
+                            <span class="tag">AI Model</span>
+                            <span class="tag">Productivity</span>
+                        </div>
                         <p class="tool-desc" data-lang="desc-cursor">Trình soạn thảo mã được hỗ trợ bởi AI</p>
-                        <a href="https://cursor.sh/" target="_blank" class="tool-link" data-lang="visit">Truy cập</a>
+                        <div class="tool-actions">
+                            <a href="https://cursor.sh/" target="_blank" class="tool-link" data-lang="visit">Truy cập</a>
+                            <button class="info-btn" data-tool-id="cursor" aria-label="Xem hướng dẫn">
+                                <span>ℹ️</span>
+                            </button>
+                        </div>
                     </div>
-                    <div class="tool-card">
+                    <div class="tool-card" data-tool-id="claude-code" data-tags="code,ai-model,productivity">
+                        <button class="favorite-btn" aria-label="Thêm vào yêu thích">
+                            <span class="heart-icon">♡</span>
+                        </button>
                         <img src="https://www.google.com/s2/favicons?domain=claude.ai&sz=128" alt="Logo" class="tool-logo" onerror="this.style.display='none'; this.nextElementSibling.style.display='block';">
                         <div class="tool-icon" style="display:none;">🎭</div>
                         <h3 class="tool-name">Claude Code</h3>
+                        <div class="tool-rating" data-tool-id="claude-code">
+                            <span class="star" data-rating="1">★</span>
+                            <span class="star" data-rating="2">★</span>
+                            <span class="star" data-rating="3">★</span>
+                            <span class="star" data-rating="4">★</span>
+                            <span class="star" data-rating="5">★</span>
+                        </div>
+                        <div class="tool-tags">
+                            <span class="tag">Code</span>
+                            <span class="tag">AI Model</span>
+                            <span class="tag">Productivity</span>
+                        </div>
                         <p class="tool-desc" data-lang="desc-claudecode">Trợ lý AI lập trình mạnh mẽ từ Anthropic, hỗ trợ viết code, debug và refactor</p>
-                        <a href="https://claude.ai/" target="_blank" class="tool-link" data-lang="visit">Truy cập</a>
+                        <div class="tool-actions">
+                            <a href="https://claude.ai/" target="_blank" class="tool-link" data-lang="visit">Truy cập</a>
+                            <button class="info-btn" data-tool-id="claude-code" aria-label="Xem hướng dẫn">
+                                <span>ℹ️</span>
+                            </button>
+                        </div>
                     </div>
-                    <div class="tool-card">
+                    <div class="tool-card" data-tool-id="replit" data-tags="code,ai-model,productivity">
+                        <button class="favorite-btn" aria-label="Thêm vào yêu thích">
+                            <span class="heart-icon">♡</span>
+                        </button>
                         <img src="https://www.google.com/s2/favicons?domain=replit.com&sz=128" alt="Logo" class="tool-logo" onerror="this.style.display='none'; this.nextElementSibling.style.display='block';">
                         <div class="tool-icon" style="display:none;">🔗</div>
                         <h3 class="tool-name">Replit</h3>
+                        <div class="tool-rating" data-tool-id="replit">
+                            <span class="star" data-rating="1">★</span>
+                            <span class="star" data-rating="2">★</span>
+                            <span class="star" data-rating="3">★</span>
+                            <span class="star" data-rating="4">★</span>
+                            <span class="star" data-rating="5">★</span>
+                        </div>
+                        <div class="tool-tags">
+                            <span class="tag">Code</span>
+                            <span class="tag">AI Model</span>
+                            <span class="tag">Productivity</span>
+                        </div>
                         <p class="tool-desc" data-lang="desc-replit">Môi trường lập trình cộng tác trực tuyến</p>
-                        <a href="https://replit.com/" target="_blank" class="tool-link" data-lang="visit">Truy cập</a>
+                        <div class="tool-actions">
+                            <a href="https://replit.com/" target="_blank" class="tool-link" data-lang="visit">Truy cập</a>
+                            <button class="info-btn" data-tool-id="replit" aria-label="Xem hướng dẫn">
+                                <span>ℹ️</span>
+                            </button>
+                        </div>
                     </div>
-                    <div class="tool-card">
+                    <div class="tool-card" data-tool-id="wix" data-tags="code,design,productivity">
+                        <button class="favorite-btn" aria-label="Thêm vào yêu thích">
+                            <span class="heart-icon">♡</span>
+                        </button>
                         <img src="https://www.google.com/s2/favicons?domain=www.wix.com&sz=128" alt="Logo" class="tool-logo" onerror="this.style.display='none'; this.nextElementSibling.style.display='block';">
                         <div class="tool-icon" style="display:none;">🌐</div>
                         <h3 class="tool-name">Wix ADI</h3>
+                        <div class="tool-rating" data-tool-id="wix">
+                            <span class="star" data-rating="1">★</span>
+                            <span class="star" data-rating="2">★</span>
+                            <span class="star" data-rating="3">★</span>
+                            <span class="star" data-rating="4">★</span>
+                            <span class="star" data-rating="5">★</span>
+                        </div>
+                        <div class="tool-tags">
+                            <span class="tag">Code</span>
+                            <span class="tag">Design</span>
+                            <span class="tag">Productivity</span>
+                        </div>
                         <p class="tool-desc" data-lang="desc-wix">Công cụ thiết kế website AI</p>
-                        <a href="https://www.wix.com/ai/website-builder" target="_blank" class="tool-link" data-lang="visit">Truy cập</a>
+                        <div class="tool-actions">
+                            <a href="https://www.wix.com/ai/website-builder" target="_blank" class="tool-link" data-lang="visit">Truy cập</a>
+                            <button class="info-btn" data-tool-id="wix" aria-label="Xem hướng dẫn">
+                                <span>ℹ️</span>
+                            </button>
+                        </div>
                     </div>
-                    <div class="tool-card">
+                    <div class="tool-card" data-tool-id="zapier" data-tags="automation,productivity,code">
+                        <button class="favorite-btn" aria-label="Thêm vào yêu thích">
+                            <span class="heart-icon">♡</span>
+                        </button>
                         <img src="https://www.google.com/s2/favicons?domain=zapier.com&sz=128" alt="Logo" class="tool-logo" onerror="this.style.display='none'; this.nextElementSibling.style.display='block';">
                         <div class="tool-icon" style="display:none;">🔄</div>
                         <h3 class="tool-name">Zapier</h3>
+                        <div class="tool-rating" data-tool-id="zapier">
+                            <span class="star" data-rating="1">★</span>
+                            <span class="star" data-rating="2">★</span>
+                            <span class="star" data-rating="3">★</span>
+                            <span class="star" data-rating="4">★</span>
+                            <span class="star" data-rating="5">★</span>
+                        </div>
+                        <div class="tool-tags">
+                            <span class="tag">Automation</span>
+                            <span class="tag">Productivity</span>
+                            <span class="tag">Code</span>
+                        </div>
                         <p class="tool-desc" data-lang="desc-zapier">Nền tảng tự động hóa quy trình làm việc</p>
-                        <a href="https://zapier.com/" target="_blank" class="tool-link" data-lang="visit">Truy cập</a>
+                        <div class="tool-actions">
+                            <a href="https://zapier.com/" target="_blank" class="tool-link" data-lang="visit">Truy cập</a>
+                            <button class="info-btn" data-tool-id="zapier" aria-label="Xem hướng dẫn">
+                                <span>ℹ️</span>
+                            </button>
+                        </div>
                     </div>
                 </div>
             </section>
@@ -430,26 +1320,86 @@
             <section id="operations" class="tool-section">
                 <h2 class="section-title" data-lang="section-operations">📊 Vận hành / Mạng xã hội</h2>
                 <div class="tools-grid">
-                    <div class="tool-card">
+                    <div class="tool-card" data-tool-id="buffer" data-tags="social-media,productivity,automation">
+                        <button class="favorite-btn" aria-label="Thêm vào yêu thích">
+                            <span class="heart-icon">♡</span>
+                        </button>
                         <img src="https://www.google.com/s2/favicons?domain=buffer.com&sz=128" alt="Logo" class="tool-logo" onerror="this.style.display='none'; this.nextElementSibling.style.display='block';">
                         <div class="tool-icon" style="display:none;">📱</div>
                         <h3 class="tool-name">Buffer</h3>
+                        <div class="tool-rating" data-tool-id="buffer">
+                            <span class="star" data-rating="1">★</span>
+                            <span class="star" data-rating="2">★</span>
+                            <span class="star" data-rating="3">★</span>
+                            <span class="star" data-rating="4">★</span>
+                            <span class="star" data-rating="5">★</span>
+                        </div>
+                        <div class="tool-tags">
+                            <span class="tag">Social Media</span>
+                            <span class="tag">Productivity</span>
+                            <span class="tag">Automation</span>
+                        </div>
                         <p class="tool-desc" data-lang="desc-buffer">Công cụ quản lý mạng xã hội</p>
-                        <a href="https://buffer.com/" target="_blank" class="tool-link" data-lang="visit">Truy cập</a>
+                        <div class="tool-actions">
+                            <a href="https://buffer.com/" target="_blank" class="tool-link" data-lang="visit">Truy cập</a>
+                            <button class="info-btn" data-tool-id="buffer" aria-label="Xem hướng dẫn">
+                                <span>ℹ️</span>
+                            </button>
+                        </div>
                     </div>
-                    <div class="tool-card">
+                    <div class="tool-card" data-tool-id="hootsuite" data-tags="social-media,productivity,automation">
+                        <button class="favorite-btn" aria-label="Thêm vào yêu thích">
+                            <span class="heart-icon">♡</span>
+                        </button>
                         <img src="https://www.google.com/s2/favicons?domain=www.hootsuite.com&sz=128" alt="Logo" class="tool-logo" onerror="this.style.display='none'; this.nextElementSibling.style.display='block';">
                         <div class="tool-icon" style="display:none;">📈</div>
                         <h3 class="tool-name">Hootsuite</h3>
+                        <div class="tool-rating" data-tool-id="hootsuite">
+                            <span class="star" data-rating="1">★</span>
+                            <span class="star" data-rating="2">★</span>
+                            <span class="star" data-rating="3">★</span>
+                            <span class="star" data-rating="4">★</span>
+                            <span class="star" data-rating="5">★</span>
+                        </div>
+                        <div class="tool-tags">
+                            <span class="tag">Social Media</span>
+                            <span class="tag">Productivity</span>
+                            <span class="tag">Automation</span>
+                        </div>
                         <p class="tool-desc" data-lang="desc-hootsuite">Nền tảng lên lịch và phân tích mạng xã hội</p>
-                        <a href="https://www.hootsuite.com/" target="_blank" class="tool-link" data-lang="visit">Truy cập</a>
+                        <div class="tool-actions">
+                            <a href="https://www.hootsuite.com/" target="_blank" class="tool-link" data-lang="visit">Truy cập</a>
+                            <button class="info-btn" data-tool-id="hootsuite" aria-label="Xem hướng dẫn">
+                                <span>ℹ️</span>
+                            </button>
+                        </div>
                     </div>
-                    <div class="tool-card">
+                    <div class="tool-card" data-tool-id="lately" data-tags="social-media,ai-model,writing">
+                        <button class="favorite-btn" aria-label="Thêm vào yêu thích">
+                            <span class="heart-icon">♡</span>
+                        </button>
                         <img src="https://www.google.com/s2/favicons?domain=www.lately.ai&sz=128" alt="Logo" class="tool-logo" onerror="this.style.display='none'; this.nextElementSibling.style.display='block';">
                         <div class="tool-icon" style="display:none;">💬</div>
                         <h3 class="tool-name">Lately</h3>
+                        <div class="tool-rating" data-tool-id="lately">
+                            <span class="star" data-rating="1">★</span>
+                            <span class="star" data-rating="2">★</span>
+                            <span class="star" data-rating="3">★</span>
+                            <span class="star" data-rating="4">★</span>
+                            <span class="star" data-rating="5">★</span>
+                        </div>
+                        <div class="tool-tags">
+                            <span class="tag">Social Media</span>
+                            <span class="tag">AI Model</span>
+                            <span class="tag">Writing</span>
+                        </div>
                         <p class="tool-desc" data-lang="desc-lately">Tạo nội dung mạng xã hội bằng AI</p>
-                        <a href="https://www.lately.ai/" target="_blank" class="tool-link" data-lang="visit">Truy cập</a>
+                        <div class="tool-actions">
+                            <a href="https://www.lately.ai/" target="_blank" class="tool-link" data-lang="visit">Truy cập</a>
+                            <button class="info-btn" data-tool-id="lately" aria-label="Xem hướng dẫn">
+                                <span>ℹ️</span>
+                            </button>
+                        </div>
                     </div>
                 </div>
             </section>
@@ -458,40 +1408,140 @@
             <section id="tools" class="tool-section">
                 <h2 class="section-title" data-lang="section-tools">🔧 Công cụ hữu ích khác</h2>
                 <div class="tools-grid">
-                    <div class="tool-card">
+                    <div class="tool-card" data-tool-id="flowith" data-tags="super-agent,ai-model,productivity">
+                        <button class="favorite-btn" aria-label="Thêm vào yêu thích">
+                            <span class="heart-icon">♡</span>
+                        </button>
                         <img src="https://try.flowith.io/favicon.ico" alt="Flowith" class="tool-logo" onerror="this.style.display='none'; this.nextElementSibling.style.display='block';">
                         <div class="tool-icon" style="display:none;">🌊</div>
                         <h3 class="tool-name">Flowith</h3>
+                        <div class="tool-rating" data-tool-id="flowith">
+                            <span class="star" data-rating="1">★</span>
+                            <span class="star" data-rating="2">★</span>
+                            <span class="star" data-rating="3">★</span>
+                            <span class="star" data-rating="4">★</span>
+                            <span class="star" data-rating="5">★</span>
+                        </div>
+                        <div class="tool-tags">
+                            <span class="tag">Super Agent</span>
+                            <span class="tag">AI Model</span>
+                            <span class="tag">Productivity</span>
+                        </div>
                         <p class="tool-desc" data-lang="desc-flowith">Nền tảng hợp tác đa tác nhân, hỗ trợ phân tích tác vụ phức tạp</p>
-                        <a href="https://try.flowith.io/" target="_blank" class="tool-link" data-lang="visit">Truy cập</a>
+                        <div class="tool-actions">
+                            <a href="https://try.flowith.io/" target="_blank" class="tool-link" data-lang="visit">Truy cập</a>
+                            <button class="info-btn" data-tool-id="flowith" aria-label="Xem hướng dẫn">
+                                <span>ℹ️</span>
+                            </button>
+                        </div>
                     </div>
-                    <div class="tool-card">
+                    <div class="tool-card" data-tool-id="aiva" data-tags="music,ai-model,productivity">
+                        <button class="favorite-btn" aria-label="Thêm vào yêu thích">
+                            <span class="heart-icon">♡</span>
+                        </button>
                         <img src="https://www.google.com/s2/favicons?domain=www.aiva.ai&sz=128" alt="Logo" class="tool-logo" onerror="this.style.display='none'; this.nextElementSibling.style.display='block';">
                         <div class="tool-icon" style="display:none;">🎵</div>
                         <h3 class="tool-name">AIVA</h3>
+                        <div class="tool-rating" data-tool-id="aiva">
+                            <span class="star" data-rating="1">★</span>
+                            <span class="star" data-rating="2">★</span>
+                            <span class="star" data-rating="3">★</span>
+                            <span class="star" data-rating="4">★</span>
+                            <span class="star" data-rating="5">★</span>
+                        </div>
+                        <div class="tool-tags">
+                            <span class="tag">Music</span>
+                            <span class="tag">AI Model</span>
+                            <span class="tag">Productivity</span>
+                        </div>
                         <p class="tool-desc" data-lang="desc-aiva">Công cụ sáng tác nhạc AI</p>
-                        <a href="https://www.aiva.ai/" target="_blank" class="tool-link" data-lang="visit">Truy cập</a>
+                        <div class="tool-actions">
+                            <a href="https://www.aiva.ai/" target="_blank" class="tool-link" data-lang="visit">Truy cập</a>
+                            <button class="info-btn" data-tool-id="aiva" aria-label="Xem hướng dẫn">
+                                <span>ℹ️</span>
+                            </button>
+                        </div>
                     </div>
-                    <div class="tool-card">
+                    <div class="tool-card" data-tool-id="perplexity" data-tags="search,ai-model,productivity">
+                        <button class="favorite-btn" aria-label="Thêm vào yêu thích">
+                            <span class="heart-icon">♡</span>
+                        </button>
                         <img src="https://www.google.com/s2/favicons?domain=www.perplexity.ai&sz=128" alt="Logo" class="tool-logo" onerror="this.style.display='none'; this.nextElementSibling.style.display='block';">
                         <div class="tool-icon" style="display:none;">🔍</div>
                         <h3 class="tool-name">Perplexity AI</h3>
+                        <div class="tool-rating" data-tool-id="perplexity">
+                            <span class="star" data-rating="1">★</span>
+                            <span class="star" data-rating="2">★</span>
+                            <span class="star" data-rating="3">★</span>
+                            <span class="star" data-rating="4">★</span>
+                            <span class="star" data-rating="5">★</span>
+                        </div>
+                        <div class="tool-tags">
+                            <span class="tag">Search</span>
+                            <span class="tag">AI Model</span>
+                            <span class="tag">Productivity</span>
+                        </div>
                         <p class="tool-desc" data-lang="desc-perplexity">Công cụ tìm kiếm AI</p>
-                        <a href="https://www.perplexity.ai/" target="_blank" class="tool-link" data-lang="visit">Truy cập</a>
+                        <div class="tool-actions">
+                            <a href="https://www.perplexity.ai/" target="_blank" class="tool-link" data-lang="visit">Truy cập</a>
+                            <button class="info-btn" data-tool-id="perplexity" aria-label="Xem hướng dẫn">
+                                <span>ℹ️</span>
+                            </button>
+                        </div>
                     </div>
-                    <div class="tool-card">
+                    <div class="tool-card" data-tool-id="datarobot" data-tags="ai-model,automation,productivity">
+                        <button class="favorite-btn" aria-label="Thêm vào yêu thích">
+                            <span class="heart-icon">♡</span>
+                        </button>
                         <img src="https://www.google.com/s2/favicons?domain=www.datarobot.com&sz=128" alt="Logo" class="tool-logo" onerror="this.style.display='none'; this.nextElementSibling.style.display='block';">
                         <div class="tool-icon" style="display:none;">📊</div>
                         <h3 class="tool-name">DataRobot</h3>
+                        <div class="tool-rating" data-tool-id="datarobot">
+                            <span class="star" data-rating="1">★</span>
+                            <span class="star" data-rating="2">★</span>
+                            <span class="star" data-rating="3">★</span>
+                            <span class="star" data-rating="4">★</span>
+                            <span class="star" data-rating="5">★</span>
+                        </div>
+                        <div class="tool-tags">
+                            <span class="tag">AI Model</span>
+                            <span class="tag">Automation</span>
+                            <span class="tag">Productivity</span>
+                        </div>
                         <p class="tool-desc" data-lang="desc-datarobot">Nền tảng máy học tự động</p>
-                        <a href="https://www.datarobot.com/" target="_blank" class="tool-link" data-lang="visit">Truy cập</a>
+                        <div class="tool-actions">
+                            <a href="https://www.datarobot.com/" target="_blank" class="tool-link" data-lang="visit">Truy cập</a>
+                            <button class="info-btn" data-tool-id="datarobot" aria-label="Xem hướng dẫn">
+                                <span>ℹ️</span>
+                            </button>
+                        </div>
                     </div>
-                    <div class="tool-card">
+                    <div class="tool-card" data-tool-id="otter" data-tags="transcription,ai-model,productivity">
+                        <button class="favorite-btn" aria-label="Thêm vào yêu thích">
+                            <span class="heart-icon">♡</span>
+                        </button>
                         <img src="https://www.google.com/s2/favicons?domain=otter.ai&sz=128" alt="Logo" class="tool-logo" onerror="this.style.display='none'; this.nextElementSibling.style.display='block';">
                         <div class="tool-icon" style="display:none;">🎯</div>
                         <h3 class="tool-name">Otter.ai</h3>
+                        <div class="tool-rating" data-tool-id="otter">
+                            <span class="star" data-rating="1">★</span>
+                            <span class="star" data-rating="2">★</span>
+                            <span class="star" data-rating="3">★</span>
+                            <span class="star" data-rating="4">★</span>
+                            <span class="star" data-rating="5">★</span>
+                        </div>
+                        <div class="tool-tags">
+                            <span class="tag">Transcription</span>
+                            <span class="tag">AI Model</span>
+                            <span class="tag">Productivity</span>
+                        </div>
                         <p class="tool-desc" data-lang="desc-otter">Ghi chép và phiên âm cuộc họp AI</p>
-                        <a href="https://otter.ai/" target="_blank" class="tool-link" data-lang="visit">Truy cập</a>
+                        <div class="tool-actions">
+                            <a href="https://otter.ai/" target="_blank" class="tool-link" data-lang="visit">Truy cập</a>
+                            <button class="info-btn" data-tool-id="otter" aria-label="Xem hướng dẫn">
+                                <span>ℹ️</span>
+                            </button>
+                        </div>
                     </div>
                 </div>
             </section>
@@ -505,6 +1555,17 @@
             <p class="footer-note" data-lang="footer-note">Tất cả công cụ trên trang này đều là dịch vụ của bên thứ ba, vui lòng chú ý bảo vệ quyền riêng tư khi sử dụng</p>
         </div>
     </footer>
+
+    <!-- Guide Modal -->
+    <div class="guide-modal" id="guideModal">
+        <div class="guide-content">
+            <button class="guide-close" aria-label="Đóng">✕</button>
+            <h2 class="guide-title" id="guideTitle">Tool Name</h2>
+            <div class="guide-body" id="guideBody">
+                <p>Loading guide...</p>
+            </div>
+        </div>
+    </div>
 
     <script src="js/lang-data.js"></script>
     <script src="js/script.js"></script>

@@ -8,13 +8,18 @@ Dự án này tập hợp hơn 100 công cụ AI năng suất được chọn l�
 
 ### ✨ Tính năng nổi bật
 
-- 🎨 **Thiết kế hiện đại** - Giao diện tối (dark theme), màu sắc gradient, hiệu ứng mượt mà
+- 🎨 **Thiết kế hiện đại** - Chế độ sáng/tối (light/dark theme), màu sắc gradient, hiệu ứng mượt mà
 - 📱 **Hoàn toàn responsive** - Tương thích hoàn hảo trên mobile, tablet và desktop
-- 🌐 **Đa ngôn ngữ** - **Hỗ trợ Tiếng Việt và Tiếng Anh**, chuyển đổi dễ dàng
+- 🌐 **Đa ngôn ngữ** - **Hỗ trợ 5 ngôn ngữ**: Tiếng Việt, Tiếng Anh, Tiếng Trung, Tiếng Nhật, Tiếng Hàn
+- ⭐ **Hệ thống đánh giá** - Đánh giá 5 sao cho mỗi công cụ, lưu trữ cục bộ
+- ❤️ **Yêu thích** - Đánh dấu công cụ yêu thích, dễ dàng truy cập lại
+- 🏷️ **Lọc theo tags** - Lọc công cụ theo danh mục và chức năng
+- 📖 **Hướng dẫn sử dụng** - Hướng dẫn chi tiết cho từng công cụ (đang cập nhật)
 - 🔍 **Tìm kiếm thông minh** - Tính năng tìm kiếm real-time, nhanh chóng định vị công cụ
+- 📊 **Chế độ xem linh hoạt** - Chuyển đổi giữa Grid view và List view
 - 🚀 **Tối ưu hiệu suất** - Website tĩnh hoàn toàn, tốc độ tải nhanh
-- 🎭 **Tương tác phong phú** - Cuộn mượt, hiệu ứng hover, nút quay về đầu trang, v.v.
-- 💾 **Lưu lựa chọn ngôn ngữ** - Tự động nhớ ngôn ngữ đã chọn
+- 🎭 **Tương tác phong phú** - Cuộn mượt, hiệu ứng hover, nút quay về đầu trang
+- 💾 **Lưu trữ tùy chỉnh** - Tự động nhớ ngôn ngữ, chế độ xem, theme, đánh giá và yêu thích
 
 ## 📁 Cấu trúc file
 
@@ -73,24 +78,87 @@ http-server -p 8000
 
 1. **Nút chuyển ngôn ngữ**: Click vào nút 🌐 ở góc trên bên phải
 2. **Ngôn ngữ mặc định**: Tiếng Việt
-3. **Ngôn ngữ hỗ trợ**:
+3. **Ngôn ngữ hỗ trợ** (5 ngôn ngữ):
    - 🇻🇳 Tiếng Việt (Vietnamese)
    - 🇬🇧 Tiếng Anh (English)
+   - 🇨🇳 Tiếng Trung (Chinese)
+   - 🇯🇵 Tiếng Nhật (Japanese)
+   - 🇰🇷 Tiếng Hàn (Korean)
 
 ### Tính năng
 
 - ✅ Chuyển đổi toàn bộ nội dung trang (tiêu đề, mô tả, nút bấm)
+- ✅ Chu kỳ qua 5 ngôn ngữ bằng cách nhấp nút
 - ✅ Tự động lưu lựa chọn ngôn ngữ (localStorage)
 - ✅ Ghi nhớ ngôn ngữ khi tải lại trang
 - ✅ Hiệu ứng chuyển đổi mượt mà
 - ✅ Nút toggle với animation đẹp mắt
+
+## 🎨 Chế độ sáng/tối (Light/Dark Theme)
+
+### Cách chuyển đổi theme
+
+1. **Nút chuyển theme**: Click vào nút 🌙/☀️ ở góc trên bên phải
+2. **Theme mặc định**: Chế độ tối (Dark)
+3. **Theme hỗ trợ**:
+   - 🌙 Dark Mode - Giao diện tối, dễ nhìn trong môi trường thiếu sáng
+   - ☀️ Light Mode - Giao diện sáng, phù hợp ban ngày
+
+### Tính năng
+
+- ✅ Chuyển đổi màu sắc toàn bộ website
+- ✅ Tự động lưu lựa chọn theme (localStorage)
+- ✅ Ghi nhớ theme khi tải lại trang
+- ✅ Chuyển đổi mượt mà với CSS variables
+
+## ⭐ Hệ thống đánh giá & Yêu thích
+
+### Đánh giá công cụ
+
+1. **Hệ thống 5 sao**: Mỗi công cụ có thể được đánh giá từ 1-5 sao
+2. **Click vào sao**: Nhấp vào số sao tương ứng để đánh giá
+3. **Lưu trữ cục bộ**: Đánh giá được lưu trong trình duyệt
+
+### Yêu thích
+
+1. **Nút trái tim**: Click vào ♡ để thêm vào yêu thích
+2. **Đánh dấu**: Trái tim sẽ chuyển thành ♥ (đỏ) khi đã yêu thích
+3. **Lưu trữ**: Danh sách yêu thích được lưu trong trình duyệt
+
+## 🏷️ Lọc theo Tags
+
+### Cách sử dụng
+
+1. **Thanh filter**: Nằm ngay dưới navigation, hiển thị các tag phổ biến
+2. **Click vào tag**: Chọn tag để lọc công cụ theo danh mục
+3. **All Tools**: Click "All Tools" để hiển thị lại tất cả
+
+### Tags có sẵn
+
+- AI Model, Chatbot, Writing, Translation, Video, Image, Design
+- Documents, Career, Learning, Code, Automation, Social Media, Productivity
+
+## 📖 Hướng dẫn sử dụng công cụ
+
+### Cách xem hướng dẫn
+
+1. **Nút info**: Click vào nút ℹ️ trên mỗi tool card
+2. **Modal hiển thị**: Popup với hướng dẫn chi tiết sẽ xuất hiện
+3. **Đóng modal**: Click nút ✕ hoặc click bên ngoài để đóng
+
+### Nội dung hướng dẫn
+
+- Giới thiệu công cụ
+- Cách sử dụng từng bước
+- Tính năng nổi bật
+- Tips và tricks (đang cập nhật)
 
 ## 🎨 Danh mục công cụ
 
 Công cụ được sắp xếp theo các danh mục sau:
 
 ### 🤖 Mô hình AI đa năng
-- ChatGPT, Claude, Gemini, Grok, Kimi...
+- ChatGPT, Claude, Gemini, Grok, Kimi, DeepSeek...
 
 ### 🚀 Super Agent
 - Genspark AI, Manus...
@@ -248,15 +316,33 @@ Nếu có câu hỏi hoặc đề xuất, vui lòng:
 
 ## 📈 Lịch sử cập nhật
 
+### v2.0.0 (2025-11-20) - Major Update 🎉
+
+**Tính năng mới:**
+- 🎨 **Chế độ sáng/tối**: Light/Dark theme toggle với lưu trữ tùy chọn
+- ⭐ **Hệ thống đánh giá**: Đánh giá 5 sao cho mỗi công cụ, lưu trữ localStorage
+- ❤️ **Yêu thích**: Đánh dấu và lưu công cụ yêu thích
+- 🏷️ **Lọc theo tags**: Lọc công cụ theo 15+ tags (AI Model, Writing, Code, etc.)
+- 📖 **Hướng dẫn sử dụng**: Modal hướng dẫn chi tiết cho từng công cụ
+- 🌐 **Mở rộng đa ngôn ngữ**: Thêm 3 ngôn ngữ mới (Tiếng Trung, Nhật, Hàn) - Tổng 5 ngôn ngữ
+- 🎯 **UI/UX cải tiến**: Tool cards với favorite button, rating stars, tags, info button
+
+**Cải thiện:**
+- ♻️ Tái cấu trúc HTML - Tất cả 50 tool cards với structure mới
+- 🎨 CSS variables cho theming
+- 💾 LocalStorage cho ratings, favorites, theme, view mode, language
+- 🚀 Tối ưu hiệu suất và trải nghiệm người dùng
+
 ### v1.2.0 (2025-11-20)
 
 - 🚀 **MỚI**: Thêm phần "Super Agent" với Genspark AI và Manus
 - 🤖 **MỚI**: Thêm Kimi AI vào mục Mô hình AI đa năng
+- 🤖 **MỚI**: Thêm DeepSeek vào mục Mô hình AI đa năng
 - ✨ **MỚI**: Thêm Grok (xAI) vào mục Mô hình AI đa năng
 - 📊 **MỚI**: Chế độ hiển thị Grid/List view với nút toggle
 - 🔄 Di chuyển Flowith từ Mô hình AI đa năng sang Công cụ hữu ích khác
 - 💾 Tự động lưu chế độ hiển thị (Grid/List)
-- 📝 Tổng cộng 49 công cụ AI
+- 📝 Tổng cộng 50 công cụ AI
 
 ### v1.1.0 (2025-11-20)
 
@@ -276,13 +362,19 @@ Nếu có câu hỏi hoặc đề xuất, vui lòng:
 
 ## 🔮 Kế hoạch tương lai
 
-- [ ] Thêm hệ thống đánh giá công cụ
-- [ ] Tính năng lưu công cụ yêu thích
-- [ ] Chế độ sáng/tối (light/dark theme toggle)
-- [ ] Hỗ trợ thêm ngôn ngữ (Tiếng Trung, Nhật, Hàn...)
-- [ ] Thêm hướng dẫn sử dụng cho từng công cụ
-- [ ] Tích hợp logo thật của các công cụ
-- [ ] Tính năng lọc theo tags
+- [x] ~~Thêm hệ thống đánh giá công cụ~~ ✅ Hoàn thành v2.0.0
+- [x] ~~Tính năng lưu công cụ yêu thích~~ ✅ Hoàn thành v2.0.0
+- [x] ~~Chế độ sáng/tối (light/dark theme toggle)~~ ✅ Hoàn thành v2.0.0
+- [x] ~~Hỗ trợ thêm ngôn ngữ (Tiếng Trung, Nhật, Hàn)~~ ✅ Hoàn thành v2.0.0
+- [x] ~~Tính năng lọc theo tags~~ ✅ Hoàn thành v2.0.0
+- [x] ~~Tích hợp logo thật của các công cụ~~ ✅ Hoàn thành (Google Favicon API)
+- [ ] Hoàn thiện hướng dẫn sử dụng cho tất cả 50 công cụ
+- [ ] Trang favorites riêng biệt với danh sách yêu thích
+- [ ] Export/Import danh sách yêu thích và đánh giá
+- [ ] Thêm chế độ xem compact (density toggle)
+- [ ] Tích hợp PWA (Progressive Web App)
+- [ ] Dark mode với nhiều color schemes
+- [ ] Thêm công cụ AI mới (mục tiêu: 100+ tools)
 
 ## 🎮 Demo
 
