@@ -1,0 +1,512 @@
+<!DOCTYPE html>
+<html lang="vi">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <meta name="description" content="AI Toolbox - công cụ AI năng suất hàng đầu">
+    <title>AI Toolbox - Trang điều hướng công cụ AI</title>
+    <link rel="stylesheet" href="css/styles.css">
+</head>
+<body>
+    <!-- Language Toggle Button -->
+    <button id="langToggle" class="lang-toggle" aria-label="Chuyển đổi ngôn ngữ">
+        <span class="lang-icon">🌐</span>
+        <span class="lang-text">EN</span>
+    </button>
+
+    <header class="header">
+        <div class="container">
+            <h1 class="logo">🎯 AI Toolbox</h1>
+            <p class="subtitle" data-lang="subtitle">Công cụ AI năng suất hàng đầu</p>
+            <p class="tagline" data-lang="tagline">Tất cả công cụ đều được chọn lọc kỹ lưỡng: Hạn mức miễn phí nhiều, Thân thiện với người mới, Dễ sử dụng, Tăng năng suất cực đại</p>
+        </div>
+    </header>
+
+    <nav class="main-nav">
+        <div class="container">
+            <div class="nav-controls">
+                <ul class="nav-list">
+                    <li><a href="#super-agent" data-lang="nav-super-agent">🚀 Super Agent</a></li>
+                    <li><a href="#writing" data-lang="nav-writing">✍️ Viết lách</a></li>
+                    <li><a href="#visual" data-lang="nav-visual">🎨 Hình ảnh</a></li>
+                    <li><a href="#career" data-lang="nav-career">💼 Nghề nghiệp</a></li>
+                    <li><a href="#learning" data-lang="nav-learning">📚 Học tập</a></li>
+                    <li><a href="#documents" data-lang="nav-documents">📄 Tài liệu</a></li>
+                    <li><a href="#operations" data-lang="nav-operations">📊 Vận hành</a></li>
+                    <li><a href="#code" data-lang="nav-code">💻 Lập trình</a></li>
+                    <li><a href="#tools" data-lang="nav-tools">🔧 Công cụ</a></li>
+                </ul>
+
+                <!-- View Toggle Buttons -->
+                <div class="view-toggle">
+                    <button id="gridViewBtn" class="view-btn active" aria-label="Grid View" data-lang-title="view-grid">
+                        <span class="view-icon">⊞</span>
+                        <span class="view-text" data-lang="view-grid">Lưới</span>
+                    </button>
+                    <button id="listViewBtn" class="view-btn" aria-label="List View" data-lang-title="view-list">
+                        <span class="view-icon">☰</span>
+                        <span class="view-text" data-lang="view-list">Danh sách</span>
+                    </button>
+                </div>
+            </div>
+        </div>
+    </nav>
+
+    <main class="main-content">
+        <div class="container">
+
+            <!-- General Large Models Section -->
+            <section id="general-models" class="tool-section">
+                <h2 class="section-title" data-lang="section-general">🤖 Mô hình AI đa năng</h2>
+                <div class="tools-grid">
+                    <div class="tool-card">
+                        <img src="https://chat.openai.com/favicon.ico" alt="ChatGPT" class="tool-logo" onerror="this.style.display='none'; this.nextElementSibling.style.display='block';">
+                        <div class="tool-icon" style="display:none;">🧠</div>
+                        <h3 class="tool-name">ChatGPT</h3>
+                        <p class="tool-desc" data-lang="desc-chatgpt">Trợ lý AI đối thoại mạnh mẽ của OpenAI</p>
+                        <a href="https://chat.openai.com/" target="_blank" class="tool-link" data-lang="visit">Truy cập</a>
+                    </div>
+                    <div class="tool-card">
+                        <img src="https://claude.ai/favicon.ico" alt="Claude" class="tool-logo" onerror="this.style.display='none'; this.nextElementSibling.style.display='block';">
+                        <div class="tool-icon" style="display:none;">🎭</div>
+                        <h3 class="tool-name">Claude</h3>
+                        <p class="tool-desc" data-lang="desc-claude">Trợ lý thông minh của Anthropic, xuất sắc trong phân tích và viết lách</p>
+                        <a href="https://claude.ai/" target="_blank" class="tool-link" data-lang="visit">Truy cập</a>
+                    </div>
+                    <div class="tool-card">
+                        <img src="https://www.gstatic.com/lamda/images/gemini_favicon_f069958c85030456e93de685481c559f160ea06b.png" alt="Gemini" class="tool-logo" onerror="this.style.display='none'; this.nextElementSibling.style.display='block';">
+                        <div class="tool-icon" style="display:none;">✨</div>
+                        <h3 class="tool-name">Gemini</h3>
+                        <p class="tool-desc" data-lang="desc-gemini">Mô hình AI đa phương thức của Google</p>
+                        <a href="https://gemini.google.com/" target="_blank" class="tool-link" data-lang="visit">Truy cập</a>
+                    </div>
+                    <div class="tool-card">
+                        <img src="https://www.google.com/s2/favicons?domain=x.ai&sz=128" alt="Grok" class="tool-logo" onerror="this.style.display='none'; this.nextElementSibling.style.display='block';">
+                        <div class="tool-icon" style="display:none;">🤖</div>
+                        <h3 class="tool-name">Grok</h3>
+                        <p class="tool-desc" data-lang="desc-grok">Mô hình AI của xAI, được tích hợp trên nền tảng X</p>
+                        <a href="https://x.ai/" target="_blank" class="tool-link" data-lang="visit">Truy cập</a>
+                    </div>
+                    <div class="tool-card">
+                        <img src="https://www.google.com/s2/favicons?domain=kimi.moonshot.cn&sz=128" alt="Kimi" class="tool-logo" onerror="this.style.display='none'; this.nextElementSibling.style.display='block';">
+                        <div class="tool-icon" style="display:none;">🌙</div>
+                        <h3 class="tool-name">Kimi</h3>
+                        <p class="tool-desc" data-lang="desc-kimi">Trợ lý AI của Moonshot, hỗ trợ ngữ cảnh siêu dài</p>
+                        <a href="https://kimi.moonshot.cn/" target="_blank" class="tool-link" data-lang="visit">Truy cập</a>
+                    </div>
+                </div>
+            </section>
+
+            <!-- Super Agent Section -->
+            <section id="super-agent" class="tool-section">
+                <h2 class="section-title" data-lang="section-super-agent">🚀 Super Agent</h2>
+                <div class="tools-grid">
+                    <div class="tool-card">
+                        <img src="https://www.google.com/s2/favicons?domain=genspark.ai&sz=128" alt="Genspark AI" class="tool-logo" onerror="this.style.display='none'; this.nextElementSibling.style.display='block';">
+                        <div class="tool-icon" style="display:none;">⚡</div>
+                        <h3 class="tool-name">Genspark AI</h3>
+                        <p class="tool-desc" data-lang="desc-genspark">Công cụ tìm kiếm AI thế hệ mới với khả năng tổng hợp thông tin</p>
+                        <a href="https://genspark.ai/" target="_blank" class="tool-link" data-lang="visit">Truy cập</a>
+                    </div>
+                    <div class="tool-card">
+                        <img src="https://www.google.com/s2/favicons?domain=manus.im&sz=128" alt="Manus" class="tool-logo" onerror="this.style.display='none'; this.nextElementSibling.style.display='block';">
+                        <div class="tool-icon" style="display:none;">🤝</div>
+                        <h3 class="tool-name">Manus</h3>
+                        <p class="tool-desc" data-lang="desc-manus">Nền tảng hợp tác và tự động hóa công việc với AI</p>
+                        <a href="https://manus.im/" target="_blank" class="tool-link" data-lang="visit">Truy cập</a>
+                    </div>
+                </div>
+            </section>
+
+            <!-- Writing Section -->
+            <section id="writing" class="tool-section">
+                <h2 class="section-title" data-lang="section-writing">✍️ Viết lách & Nội dung</h2>
+                <div class="tools-grid">
+                    <div class="tool-card">
+                        <img src="https://www.google.com/s2/favicons?domain=www.jasper.ai&sz=128" alt="Logo" class="tool-logo" onerror="this.style.display='none'; this.nextElementSibling.style.display='block';">
+                        <div class="tool-icon" style="display:none;">📝</div>
+                        <h3 class="tool-name">Jasper AI</h3>
+                        <p class="tool-desc" data-lang="desc-jasper">Công cụ tạo nội dung marketing chuyên nghiệp</p>
+                        <a href="https://www.jasper.ai/" target="_blank" class="tool-link" data-lang="visit">Truy cập</a>
+                    </div>
+                    <div class="tool-card">
+                        <img src="https://www.google.com/s2/favicons?domain=www.copy.ai&sz=128" alt="Logo" class="tool-logo" onerror="this.style.display='none'; this.nextElementSibling.style.display='block';">
+                        <div class="tool-icon" style="display:none;">✏️</div>
+                        <h3 class="tool-name">Copy.ai</h3>
+                        <p class="tool-desc" data-lang="desc-copyai">Tạo nội dung sáng tạo nhanh chóng</p>
+                        <a href="https://www.copy.ai/" target="_blank" class="tool-link" data-lang="visit">Truy cập</a>
+                    </div>
+                    <div class="tool-card">
+                        <img src="https://www.google.com/s2/favicons?domain=writesonic.com&sz=128" alt="Logo" class="tool-logo" onerror="this.style.display='none'; this.nextElementSibling.style.display='block';">
+                        <div class="tool-icon" style="display:none;">📰</div>
+                        <h3 class="tool-name">Writesonic</h3>
+                        <p class="tool-desc" data-lang="desc-writesonic">Nền tảng sáng tạo nội dung được hỗ trợ bởi AI</p>
+                        <a href="https://writesonic.com/" target="_blank" class="tool-link" data-lang="visit">Truy cập</a>
+                    </div>
+                    <div class="tool-card">
+                        <img src="https://www.google.com/s2/favicons?domain=www.grammarly.com&sz=128" alt="Logo" class="tool-logo" onerror="this.style.display='none'; this.nextElementSibling.style.display='block';">
+                        <div class="tool-icon" style="display:none;">🖋️</div>
+                        <h3 class="tool-name">Grammarly</h3>
+                        <p class="tool-desc" data-lang="desc-grammarly">Trợ lý ngữ pháp và viết lách thông minh</p>
+                        <a href="https://www.grammarly.com/" target="_blank" class="tool-link" data-lang="visit">Truy cập</a>
+                    </div>
+                </div>
+            </section>
+
+            <!-- Translation Section -->
+            <section id="translation" class="tool-section">
+                <h2 class="section-title" data-lang="section-translation">🌍 Dịch thuật & Ngôn ngữ</h2>
+                <div class="tools-grid">
+                    <div class="tool-card">
+                        <img src="https://www.google.com/s2/favicons?domain=www.deepl.com&sz=128" alt="Logo" class="tool-logo" onerror="this.style.display='none'; this.nextElementSibling.style.display='block';">
+                        <div class="tool-icon" style="display:none;">🔤</div>
+                        <h3 class="tool-name">DeepL</h3>
+                        <p class="tool-desc" data-lang="desc-deepl">Dịch thuật chất lượng cao với mạng neural</p>
+                        <a href="https://www.deepl.com/" target="_blank" class="tool-link" data-lang="visit">Truy cập</a>
+                    </div>
+                    <div class="tool-card">
+                        <img src="https://www.google.com/s2/favicons?domain=translate.google.com&sz=128" alt="Logo" class="tool-logo" onerror="this.style.display='none'; this.nextElementSibling.style.display='block';">
+                        <div class="tool-icon" style="display:none;">🗣️</div>
+                        <h3 class="tool-name">Google Translate</h3>
+                        <p class="tool-desc" data-lang="desc-googletranslate">Công cụ dịch thuật được sử dụng rộng rãi nhất toàn cầu</p>
+                        <a href="https://translate.google.com/" target="_blank" class="tool-link" data-lang="visit">Truy cập</a>
+                    </div>
+                    <div class="tool-card">
+                        <img src="https://www.google.com/s2/favicons?domain=papago.naver.com&sz=128" alt="Logo" class="tool-logo" onerror="this.style.display='none'; this.nextElementSibling.style.display='block';">
+                        <div class="tool-icon" style="display:none;">📖</div>
+                        <h3 class="tool-name">Papago</h3>
+                        <p class="tool-desc" data-lang="desc-papago">Dịch vụ dịch thuật chuyên về ngôn ngữ châu Á</p>
+                        <a href="https://papago.naver.com/" target="_blank" class="tool-link" data-lang="visit">Truy cập</a>
+                    </div>
+                </div>
+            </section>
+
+            <!-- Video Generation Section -->
+            <section id="video" class="tool-section">
+                <h2 class="section-title" data-lang="section-video">🎬 Tạo video AI</h2>
+                <div class="tools-grid">
+                    <div class="tool-card">
+                        <img src="https://www.google.com/s2/favicons?domain=runwayml.com&sz=128" alt="Logo" class="tool-logo" onerror="this.style.display='none'; this.nextElementSibling.style.display='block';">
+                        <div class="tool-icon" style="display:none;">🎥</div>
+                        <h3 class="tool-name">Runway</h3>
+                        <p class="tool-desc" data-lang="desc-runway">Nền tảng chỉnh sửa và tạo video AI</p>
+                        <a href="https://runwayml.com/" target="_blank" class="tool-link" data-lang="visit">Truy cập</a>
+                    </div>
+                    <div class="tool-card">
+                        <img src="https://www.google.com/s2/favicons?domain=www.synthesia.io&sz=128" alt="Logo" class="tool-logo" onerror="this.style.display='none'; this.nextElementSibling.style.display='block';">
+                        <div class="tool-icon" style="display:none;">🎞️</div>
+                        <h3 class="tool-name">Synthesia</h3>
+                        <p class="tool-desc" data-lang="desc-synthesia">Tạo video với người dẫn ảo AI</p>
+                        <a href="https://www.synthesia.io/" target="_blank" class="tool-link" data-lang="visit">Truy cập</a>
+                    </div>
+                    <div class="tool-card">
+                        <img src="https://www.google.com/s2/favicons?domain=pictory.ai&sz=128" alt="Logo" class="tool-logo" onerror="this.style.display='none'; this.nextElementSibling.style.display='block';">
+                        <div class="tool-icon" style="display:none;">📹</div>
+                        <h3 class="tool-name">Pictory</h3>
+                        <p class="tool-desc" data-lang="desc-pictory">Công cụ chuyển văn bản thành video</p>
+                        <a href="https://pictory.ai/" target="_blank" class="tool-link" data-lang="visit">Truy cập</a>
+                    </div>
+                    <div class="tool-card">
+                        <img src="https://www.google.com/s2/favicons?domain=www.descript.com&sz=128" alt="Logo" class="tool-logo" onerror="this.style.display='none'; this.nextElementSibling.style.display='block';">
+                        <div class="tool-icon" style="display:none;">🎬</div>
+                        <h3 class="tool-name">Descript</h3>
+                        <p class="tool-desc" data-lang="desc-descript">Công cụ chỉnh sửa video và podcast</p>
+                        <a href="https://www.descript.com/" target="_blank" class="tool-link" data-lang="visit">Truy cập</a>
+                    </div>
+                </div>
+            </section>
+
+            <!-- Visual Section -->
+            <section id="visual" class="tool-section">
+                <h2 class="section-title" data-lang="section-visual">🎨 Tạo ảnh / Thiết kế</h2>
+                <div class="tools-grid">
+                    <div class="tool-card">
+                        <img src="https://www.google.com/s2/favicons?domain=www.midjourney.com&sz=128" alt="Logo" class="tool-logo" onerror="this.style.display='none'; this.nextElementSibling.style.display='block';">
+                        <div class="tool-icon" style="display:none;">🖼️</div>
+                        <h3 class="tool-name">Midjourney</h3>
+                        <p class="tool-desc" data-lang="desc-midjourney">Công cụ tạo nghệ thuật AI hàng đầu</p>
+                        <a href="https://www.midjourney.com/" target="_blank" class="tool-link" data-lang="visit">Truy cập</a>
+                    </div>
+                    <div class="tool-card">
+                        <img src="https://www.google.com/s2/favicons?domain=openai.com&sz=128" alt="Logo" class="tool-logo" onerror="this.style.display='none'; this.nextElementSibling.style.display='block';">
+                        <div class="tool-icon" style="display:none;">🎨</div>
+                        <h3 class="tool-name">DALL-E 3</h3>
+                        <p class="tool-desc" data-lang="desc-dalle">Mô hình tạo ảnh của OpenAI</p>
+                        <a href="https://openai.com/dall-e-3" target="_blank" class="tool-link" data-lang="visit">Truy cập</a>
+                    </div>
+                    <div class="tool-card">
+                        <img src="https://www.google.com/s2/favicons?domain=stability.ai&sz=128" alt="Logo" class="tool-logo" onerror="this.style.display='none'; this.nextElementSibling.style.display='block';">
+                        <div class="tool-icon" style="display:none;">🖌️</div>
+                        <h3 class="tool-name">Stable Diffusion</h3>
+                        <p class="tool-desc" data-lang="desc-stablediffusion">Tạo ảnh AI mã nguồn mở</p>
+                        <a href="https://stability.ai/" target="_blank" class="tool-link" data-lang="visit">Truy cập</a>
+                    </div>
+                    <div class="tool-card">
+                        <img src="https://www.google.com/s2/favicons?domain=www.canva.com&sz=128" alt="Logo" class="tool-logo" onerror="this.style.display='none'; this.nextElementSibling.style.display='block';">
+                        <div class="tool-icon" style="display:none;">🌟</div>
+                        <h3 class="tool-name">Canva AI</h3>
+                        <p class="tool-desc" data-lang="desc-canva">Tính năng AI của nền tảng thiết kế trực tuyến</p>
+                        <a href="https://www.canva.com/ai-image-generator/" target="_blank" class="tool-link" data-lang="visit">Truy cập</a>
+                    </div>
+                </div>
+            </section>
+
+            <!-- Image Editing Section -->
+            <section id="image-editing" class="tool-section">
+                <h2 class="section-title" data-lang="section-image-editing">✨ Chỉnh sửa ảnh / Ảnh chân dung</h2>
+                <div class="tools-grid">
+                    <div class="tool-card">
+                        <img src="https://www.google.com/s2/favicons?domain=www.remove.bg&sz=128" alt="Logo" class="tool-logo" onerror="this.style.display='none'; this.nextElementSibling.style.display='block';">
+                        <div class="tool-icon" style="display:none;">🔧</div>
+                        <h3 class="tool-name">Remove.bg</h3>
+                        <p class="tool-desc" data-lang="desc-removebg">Công cụ xóa phông nền AI tự động</p>
+                        <a href="https://www.remove.bg/" target="_blank" class="tool-link" data-lang="visit">Truy cập</a>
+                    </div>
+                    <div class="tool-card">
+                        <img src="https://www.google.com/s2/favicons?domain=www.fotor.com&sz=128" alt="Logo" class="tool-logo" onerror="this.style.display='none'; this.nextElementSibling.style.display='block';">
+                        <div class="tool-icon" style="display:none;">📸</div>
+                        <h3 class="tool-name">Photor AI</h3>
+                        <p class="tool-desc" data-lang="desc-photorai">Tạo ảnh chân dung AI</p>
+                        <a href="https://www.fotor.com/features/ai-headshot-generator/" target="_blank" class="tool-link" data-lang="visit">Truy cập</a>
+                    </div>
+                    <div class="tool-card">
+                        <img src="https://www.google.com/s2/favicons?domain=remini.ai&sz=128" alt="Logo" class="tool-logo" onerror="this.style.display='none'; this.nextElementSibling.style.display='block';">
+                        <div class="tool-icon" style="display:none;">🎭</div>
+                        <h3 class="tool-name">Remini</h3>
+                        <p class="tool-desc" data-lang="desc-remini">Nâng cao và phục hồi ảnh</p>
+                        <a href="https://remini.ai/" target="_blank" class="tool-link" data-lang="visit">Truy cập</a>
+                    </div>
+                </div>
+            </section>
+
+            <!-- Documents Section -->
+            <section id="documents" class="tool-section">
+                <h2 class="section-title" data-lang="section-documents">📄 Tài liệu / PPT / PDF</h2>
+                <div class="tools-grid">
+                    <div class="tool-card">
+                        <img src="https://www.google.com/s2/favicons?domain=gamma.app&sz=128" alt="Logo" class="tool-logo" onerror="this.style.display='none'; this.nextElementSibling.style.display='block';">
+                        <div class="tool-icon" style="display:none;">📊</div>
+                        <h3 class="tool-name">Gamma</h3>
+                        <p class="tool-desc" data-lang="desc-gamma">Tạo bài thuyết trình với AI</p>
+                        <a href="https://gamma.app/" target="_blank" class="tool-link" data-lang="visit">Truy cập</a>
+                    </div>
+                    <div class="tool-card">
+                        <img src="https://www.google.com/s2/favicons?domain=www.beautiful.ai&sz=128" alt="Logo" class="tool-logo" onerror="this.style.display='none'; this.nextElementSibling.style.display='block';">
+                        <div class="tool-icon" style="display:none;">📑</div>
+                        <h3 class="tool-name">Beautiful.ai</h3>
+                        <p class="tool-desc" data-lang="desc-beautiful">Trợ lý thiết kế PPT thông minh</p>
+                        <a href="https://www.beautiful.ai/" target="_blank" class="tool-link" data-lang="visit">Truy cập</a>
+                    </div>
+                    <div class="tool-card">
+                        <img src="https://www.google.com/s2/favicons?domain=www.chatpdf.com&sz=128" alt="Logo" class="tool-logo" onerror="this.style.display='none'; this.nextElementSibling.style.display='block';">
+                        <div class="tool-icon" style="display:none;">📋</div>
+                        <h3 class="tool-name">ChatPDF</h3>
+                        <p class="tool-desc" data-lang="desc-chatpdf">Trò chuyện với PDF, trích xuất thông tin nhanh chóng</p>
+                        <a href="https://www.chatpdf.com/" target="_blank" class="tool-link" data-lang="visit">Truy cập</a>
+                    </div>
+                    <div class="tool-card">
+                        <img src="https://www.google.com/s2/favicons?domain=www.notion.so&sz=128" alt="Logo" class="tool-logo" onerror="this.style.display='none'; this.nextElementSibling.style.display='block';">
+                        <div class="tool-icon" style="display:none;">📝</div>
+                        <h3 class="tool-name">Notion AI</h3>
+                        <p class="tool-desc" data-lang="desc-notion">Ghi chú thông minh và quản lý tài liệu</p>
+                        <a href="https://www.notion.so/product/ai" target="_blank" class="tool-link" data-lang="visit">Truy cập</a>
+                    </div>
+                </div>
+            </section>
+
+            <!-- Career Section -->
+            <section id="career" class="tool-section">
+                <h2 class="section-title" data-lang="section-career">💼 Nghề nghiệp / CV / Phỏng vấn</h2>
+                <div class="tools-grid">
+                    <div class="tool-card">
+                        <img src="https://www.google.com/s2/favicons?domain=resume.io&sz=128" alt="Logo" class="tool-logo" onerror="this.style.display='none'; this.nextElementSibling.style.display='block';">
+                        <div class="tool-icon" style="display:none;">📄</div>
+                        <h3 class="tool-name">Resume.io</h3>
+                        <p class="tool-desc" data-lang="desc-resumeio">Công cụ tạo CV chuyên nghiệp</p>
+                        <a href="https://resume.io/" target="_blank" class="tool-link" data-lang="visit">Truy cập</a>
+                    </div>
+                    <div class="tool-card">
+                        <img src="https://www.google.com/s2/favicons?domain=www.kickresume.com&sz=128" alt="Logo" class="tool-logo" onerror="this.style.display='none'; this.nextElementSibling.style.display='block';">
+                        <div class="tool-icon" style="display:none;">💡</div>
+                        <h3 class="tool-name">Kickresume</h3>
+                        <p class="tool-desc" data-lang="desc-kickresume">Tạo CV và thư xin việc bằng AI</p>
+                        <a href="https://www.kickresume.com/" target="_blank" class="tool-link" data-lang="visit">Truy cập</a>
+                    </div>
+                    <div class="tool-card">
+                        <img src="https://www.google.com/s2/favicons?domain=interviewai.me&sz=128" alt="Logo" class="tool-logo" onerror="this.style.display='none'; this.nextElementSibling.style.display='block';">
+                        <div class="tool-icon" style="display:none;">🎯</div>
+                        <h3 class="tool-name">InterviewAI</h3>
+                        <p class="tool-desc" data-lang="desc-interviewai">Nền tảng luyện tập phỏng vấn mô phỏng</p>
+                        <a href="https://interviewai.me/" target="_blank" class="tool-link" data-lang="visit">Truy cập</a>
+                    </div>
+                </div>
+            </section>
+
+            <!-- Learning Section -->
+            <section id="learning" class="tool-section">
+                <h2 class="section-title" data-lang="section-learning">📚 Học tập / Tiếng Anh</h2>
+                <div class="tools-grid">
+                    <div class="tool-card">
+                        <img src="https://www.google.com/s2/favicons?domain=elsaspeak.com&sz=128" alt="Logo" class="tool-logo" onerror="this.style.display='none'; this.nextElementSibling.style.display='block';">
+                        <div class="tool-icon" style="display:none;">🗣️</div>
+                        <h3 class="tool-name">Elsa Speak</h3>
+                        <p class="tool-desc" data-lang="desc-elsa">Luyện phát âm tiếng Anh với AI</p>
+                        <a href="https://elsaspeak.com/" target="_blank" class="tool-link" data-lang="visit">Truy cập</a>
+                    </div>
+                    <div class="tool-card">
+                        <img src="https://www.google.com/s2/favicons?domain=www.duolingo.com&sz=128" alt="Logo" class="tool-logo" onerror="this.style.display='none'; this.nextElementSibling.style.display='block';">
+                        <div class="tool-icon" style="display:none;">📖</div>
+                        <h3 class="tool-name">Duolingo</h3>
+                        <p class="tool-desc" data-lang="desc-duolingo">Ứng dụng học ngôn ngữ được hỗ trợ bởi AI</p>
+                        <a href="https://www.duolingo.com/" target="_blank" class="tool-link" data-lang="visit">Truy cập</a>
+                    </div>
+                    <div class="tool-card">
+                        <img src="https://www.google.com/s2/favicons?domain=quizlet.com&sz=128" alt="Logo" class="tool-logo" onerror="this.style.display='none'; this.nextElementSibling.style.display='block';">
+                        <div class="tool-icon" style="display:none;">🎓</div>
+                        <h3 class="tool-name">Quizlet AI</h3>
+                        <p class="tool-desc" data-lang="desc-quizlet">Thẻ học tập thông minh và bài kiểm tra</p>
+                        <a href="https://quizlet.com/" target="_blank" class="tool-link" data-lang="visit">Truy cập</a>
+                    </div>
+                    <div class="tool-card">
+                        <img src="https://www.google.com/s2/favicons?domain=www.khanacademy.org&sz=128" alt="Logo" class="tool-logo" onerror="this.style.display='none'; this.nextElementSibling.style.display='block';">
+                        <div class="tool-icon" style="display:none;">🧠</div>
+                        <h3 class="tool-name">Khan Academy</h3>
+                        <p class="tool-desc" data-lang="desc-khan">Nền tảng học trực tuyến miễn phí</p>
+                        <a href="https://www.khanacademy.org/" target="_blank" class="tool-link" data-lang="visit">Truy cập</a>
+                    </div>
+                </div>
+            </section>
+
+            <!-- Code Section -->
+            <section id="code" class="tool-section">
+                <h2 class="section-title" data-lang="section-code">💻 Lập trình / Website / Tự động hóa</h2>
+                <div class="tools-grid">
+                    <div class="tool-card">
+                        <img src="https://www.google.com/s2/favicons?domain=github.com&sz=128" alt="Logo" class="tool-logo" onerror="this.style.display='none'; this.nextElementSibling.style.display='block';">
+                        <div class="tool-icon" style="display:none;">🤖</div>
+                        <h3 class="tool-name">GitHub Copilot</h3>
+                        <p class="tool-desc" data-lang="desc-copilot">Trợ lý hoàn thiện mã AI</p>
+                        <a href="https://github.com/features/copilot" target="_blank" class="tool-link" data-lang="visit">Truy cập</a>
+                    </div>
+                    <div class="tool-card">
+                        <img src="https://www.google.com/s2/favicons?domain=cursor.sh&sz=128" alt="Logo" class="tool-logo" onerror="this.style.display='none'; this.nextElementSibling.style.display='block';">
+                        <div class="tool-icon" style="display:none;">⚡</div>
+                        <h3 class="tool-name">Cursor</h3>
+                        <p class="tool-desc" data-lang="desc-cursor">Trình soạn thảo mã được hỗ trợ bởi AI</p>
+                        <a href="https://cursor.sh/" target="_blank" class="tool-link" data-lang="visit">Truy cập</a>
+                    </div>
+                    <div class="tool-card">
+                        <img src="https://www.google.com/s2/favicons?domain=claude.ai&sz=128" alt="Logo" class="tool-logo" onerror="this.style.display='none'; this.nextElementSibling.style.display='block';">
+                        <div class="tool-icon" style="display:none;">🎭</div>
+                        <h3 class="tool-name">Claude Code</h3>
+                        <p class="tool-desc" data-lang="desc-claudecode">Trợ lý AI lập trình mạnh mẽ từ Anthropic, hỗ trợ viết code, debug và refactor</p>
+                        <a href="https://claude.ai/" target="_blank" class="tool-link" data-lang="visit">Truy cập</a>
+                    </div>
+                    <div class="tool-card">
+                        <img src="https://www.google.com/s2/favicons?domain=replit.com&sz=128" alt="Logo" class="tool-logo" onerror="this.style.display='none'; this.nextElementSibling.style.display='block';">
+                        <div class="tool-icon" style="display:none;">🔗</div>
+                        <h3 class="tool-name">Replit</h3>
+                        <p class="tool-desc" data-lang="desc-replit">Môi trường lập trình cộng tác trực tuyến</p>
+                        <a href="https://replit.com/" target="_blank" class="tool-link" data-lang="visit">Truy cập</a>
+                    </div>
+                    <div class="tool-card">
+                        <img src="https://www.google.com/s2/favicons?domain=www.wix.com&sz=128" alt="Logo" class="tool-logo" onerror="this.style.display='none'; this.nextElementSibling.style.display='block';">
+                        <div class="tool-icon" style="display:none;">🌐</div>
+                        <h3 class="tool-name">Wix ADI</h3>
+                        <p class="tool-desc" data-lang="desc-wix">Công cụ thiết kế website AI</p>
+                        <a href="https://www.wix.com/ai/website-builder" target="_blank" class="tool-link" data-lang="visit">Truy cập</a>
+                    </div>
+                    <div class="tool-card">
+                        <img src="https://www.google.com/s2/favicons?domain=zapier.com&sz=128" alt="Logo" class="tool-logo" onerror="this.style.display='none'; this.nextElementSibling.style.display='block';">
+                        <div class="tool-icon" style="display:none;">🔄</div>
+                        <h3 class="tool-name">Zapier</h3>
+                        <p class="tool-desc" data-lang="desc-zapier">Nền tảng tự động hóa quy trình làm việc</p>
+                        <a href="https://zapier.com/" target="_blank" class="tool-link" data-lang="visit">Truy cập</a>
+                    </div>
+                </div>
+            </section>
+
+            <!-- Operations Section -->
+            <section id="operations" class="tool-section">
+                <h2 class="section-title" data-lang="section-operations">📊 Vận hành / Mạng xã hội</h2>
+                <div class="tools-grid">
+                    <div class="tool-card">
+                        <img src="https://www.google.com/s2/favicons?domain=buffer.com&sz=128" alt="Logo" class="tool-logo" onerror="this.style.display='none'; this.nextElementSibling.style.display='block';">
+                        <div class="tool-icon" style="display:none;">📱</div>
+                        <h3 class="tool-name">Buffer</h3>
+                        <p class="tool-desc" data-lang="desc-buffer">Công cụ quản lý mạng xã hội</p>
+                        <a href="https://buffer.com/" target="_blank" class="tool-link" data-lang="visit">Truy cập</a>
+                    </div>
+                    <div class="tool-card">
+                        <img src="https://www.google.com/s2/favicons?domain=www.hootsuite.com&sz=128" alt="Logo" class="tool-logo" onerror="this.style.display='none'; this.nextElementSibling.style.display='block';">
+                        <div class="tool-icon" style="display:none;">📈</div>
+                        <h3 class="tool-name">Hootsuite</h3>
+                        <p class="tool-desc" data-lang="desc-hootsuite">Nền tảng lên lịch và phân tích mạng xã hội</p>
+                        <a href="https://www.hootsuite.com/" target="_blank" class="tool-link" data-lang="visit">Truy cập</a>
+                    </div>
+                    <div class="tool-card">
+                        <img src="https://www.google.com/s2/favicons?domain=www.lately.ai&sz=128" alt="Logo" class="tool-logo" onerror="this.style.display='none'; this.nextElementSibling.style.display='block';">
+                        <div class="tool-icon" style="display:none;">💬</div>
+                        <h3 class="tool-name">Lately</h3>
+                        <p class="tool-desc" data-lang="desc-lately">Tạo nội dung mạng xã hội bằng AI</p>
+                        <a href="https://www.lately.ai/" target="_blank" class="tool-link" data-lang="visit">Truy cập</a>
+                    </div>
+                </div>
+            </section>
+
+            <!-- Tools Section -->
+            <section id="tools" class="tool-section">
+                <h2 class="section-title" data-lang="section-tools">🔧 Công cụ hữu ích khác</h2>
+                <div class="tools-grid">
+                    <div class="tool-card">
+                        <img src="https://try.flowith.io/favicon.ico" alt="Flowith" class="tool-logo" onerror="this.style.display='none'; this.nextElementSibling.style.display='block';">
+                        <div class="tool-icon" style="display:none;">🌊</div>
+                        <h3 class="tool-name">Flowith</h3>
+                        <p class="tool-desc" data-lang="desc-flowith">Nền tảng hợp tác đa tác nhân, hỗ trợ phân tích tác vụ phức tạp</p>
+                        <a href="https://try.flowith.io/" target="_blank" class="tool-link" data-lang="visit">Truy cập</a>
+                    </div>
+                    <div class="tool-card">
+                        <img src="https://www.google.com/s2/favicons?domain=www.aiva.ai&sz=128" alt="Logo" class="tool-logo" onerror="this.style.display='none'; this.nextElementSibling.style.display='block';">
+                        <div class="tool-icon" style="display:none;">🎵</div>
+                        <h3 class="tool-name">AIVA</h3>
+                        <p class="tool-desc" data-lang="desc-aiva">Công cụ sáng tác nhạc AI</p>
+                        <a href="https://www.aiva.ai/" target="_blank" class="tool-link" data-lang="visit">Truy cập</a>
+                    </div>
+                    <div class="tool-card">
+                        <img src="https://www.google.com/s2/favicons?domain=www.perplexity.ai&sz=128" alt="Logo" class="tool-logo" onerror="this.style.display='none'; this.nextElementSibling.style.display='block';">
+                        <div class="tool-icon" style="display:none;">🔍</div>
+                        <h3 class="tool-name">Perplexity AI</h3>
+                        <p class="tool-desc" data-lang="desc-perplexity">Công cụ tìm kiếm AI</p>
+                        <a href="https://www.perplexity.ai/" target="_blank" class="tool-link" data-lang="visit">Truy cập</a>
+                    </div>
+                    <div class="tool-card">
+                        <img src="https://www.google.com/s2/favicons?domain=www.datarobot.com&sz=128" alt="Logo" class="tool-logo" onerror="this.style.display='none'; this.nextElementSibling.style.display='block';">
+                        <div class="tool-icon" style="display:none;">📊</div>
+                        <h3 class="tool-name">DataRobot</h3>
+                        <p class="tool-desc" data-lang="desc-datarobot">Nền tảng máy học tự động</p>
+                        <a href="https://www.datarobot.com/" target="_blank" class="tool-link" data-lang="visit">Truy cập</a>
+                    </div>
+                    <div class="tool-card">
+                        <img src="https://www.google.com/s2/favicons?domain=otter.ai&sz=128" alt="Logo" class="tool-logo" onerror="this.style.display='none'; this.nextElementSibling.style.display='block';">
+                        <div class="tool-icon" style="display:none;">🎯</div>
+                        <h3 class="tool-name">Otter.ai</h3>
+                        <p class="tool-desc" data-lang="desc-otter">Ghi chép và phiên âm cuộc họp AI</p>
+                        <a href="https://otter.ai/" target="_blank" class="tool-link" data-lang="visit">Truy cập</a>
+                    </div>
+                </div>
+            </section>
+
+        </div>
+    </main>
+
+    <footer class="footer">
+        <div class="container">
+            <p data-lang="footer-main">🎯 AI Toolbox - Đang cập nhật liên tục</p>
+            <p class="footer-note" data-lang="footer-note">Tất cả công cụ trên trang này đều là dịch vụ của bên thứ ba, vui lòng chú ý bảo vệ quyền riêng tư khi sử dụng</p>
+        </div>
+    </footer>
+
+    <script src="js/lang-data.js"></script>
+    <script src="js/script.js"></script>
+</body>
+</html>
